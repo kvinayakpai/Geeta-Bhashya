@@ -63,3 +63,4 @@ p338 प्रसुप्तशक्तिरयुक्ता printed, kept
 p342 समाधनमित्यर्थः printed, kept
 p351 परिसमृतरप्शब्दैः printed, kept; p354 क्वचिद्भाष्यं: print faint (कचिद्?), typed क्वचिद्
 p358 प्राज्ञप्रयोगेनाङ्गरूढिबाधे printed, kept
+p371 शास्त्राभ्यासेऽभ्यासशब्दस्येव: print faint (शास्त्रा-यासे), typed as read; p372 शोभनत्वभ्रान्ती printed, kept
