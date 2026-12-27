@@ -392,3 +392,4 @@ v3 bhavadipika 1155 (pp380-381); printed "तज्जनमारभ्य" kep
 v3 bhavadipika 1168 (pp385-386) ch 6 end, includes unlabelled कृछ्रादेः, एतेनेति, योगमितीति paragraphs, closing verse and colophon; printed "आधिक्यस्यास्म्भवेन", "ब्रह्मपरोक्षज्ञानिभ्यो", "कृछ्र", "ध्यास्वरूप" kept
 v3 bhavadipika 1178 (pp393-394) ch 7 opening verse included
 v3 bhavadipika 1186 is p395 only; 1193 is p396 only; printed "संहितमिदं" kept
+v3 bhavadipika 1212 (pp405-406) includes unlabelled ननु जीवभूताम्, ननु गीतायाम्, quoted verse and इति तस्य paragraphs
