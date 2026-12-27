@@ -255,3 +255,5 @@ v1 bhavadipika 665: unclosed quote after यदत्यन्तविघात
 v1 bhavadipika 681: मीमासाया as printed; 690: बहतरो, काचकं, unbalanced quotes as printed
 v1 bhavadipika 752: प्रतिपन्निति, गुणोकर्ष kept as printed
 v1 bhavadipika 773: प्रत्ययाश्रवणादित्यर्थ । as printed
+v1 bhavadipika 802: स्पष्टनम् अशोकस्पष्टनम् as printed
+v1 bhavadipika 813: इश्वरप्रतिबिम्बत्वेऽपि, ईश्वरप्रतिबिम्बस्येत्यर्थ ॥ kept as printed
