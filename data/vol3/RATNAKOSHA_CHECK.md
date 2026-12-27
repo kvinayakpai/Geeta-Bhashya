@@ -49,3 +49,14 @@ p288-289 (851): 'प्रतीपमन्य ऊर्मिः', 'भाव�
 p291-292 (857): 'अनश्व इति यथा इति', 'उपकार्येव', 'वर्तेत वर्तत' as printed.
 p294-295 (867): crop on p295 ran on into Bhavadipika; piece ends 'भवतीत्यर्थः ।'. p297-298 (875): 'परोत्प्रेक्षितार्थस्य', 'अन्यफलिकाशिल्पे' as printed; ends without verse number.
 p303-305 (883): 'वर्तमानत्वअतीतत्वार्थकत्वेन', 'इतिप्रत्ययस्यापि' (for इनि), '॥ ७.८ ॥' with a dot, as printed; quote opened before 'कूटोऽस्त्री' not closed.
+p310-312 (893): 'जिज्ञापयिषितत्वात्', 'मत्वर्थीयार्शआद्यच्प्रत्ययान्त', 'इतिं प्रतीतिं' as printed; ends without verse number (next: Bhavadipika).
+p317-318 (901): 'स्वाभविकौ', 'सुहृत्वादिभिरिति', 'ज्ञातव्य’मिति' as printed; ends without verse number (next: Bhavadipika).
+p322-324 (910): 'प्रेषणमान्यस्थानपदेन', 'मिताक्षर्यां', 'वेषेण', 'छत्र्यछत्रिगमनम्', 'अवभासेन' as printed; closing quote on 'साधारणार्थस्य न सर्वनामत्वम्’' without an opening, as printed.
+p326-327 (916): 'अन्तःकरणोपाधित्वेशायत्तत्वादि', 'कृतम ?' as printed; ends without verse number (next: Bhavadipika). p329-330 (923): 'तत उपक्रियमाणदिति', 'ऐक्यरूप्येण' as printed.
+p332-334: 'चेलादीनामिति प्राञ्चः', 'प्रमादआलस्यादि', 'मनःसंयम्य' as printed.
+p335 (956): 'देहाभावः = शरीरत्यागोऽर्थः' (with =) as printed. p337 (963): 'आङं' as printed. p338 (971): 'समाधिहीति', 'तथायोगः' as printed.
+p339 (979): 'मामेवैष्यस्यसंशयम्' as printed.
+p343-344 (1004): the quoted verse is printed twice, first ending 'तत्त्वतो विदुः', then 'तद्विदो विदुः'; both kept as printed.
+p346 (1015): opens 'येन’' with no opening quote, as printed; 'मोक्षीभवितुमिच्छुरपि' as printed. p348 (1024): 'नियमनकरणनियम' as printed.
+p351-352 (1043): 'द्वारान्', 'शङ्कते षष्ठ्या' (printed 'शङ्क ते') as printed. p354 (1053): space before comma 'प्राप्यते ,' as printed.
+p355 (1059): 'मनोध्येयमुच्यत' as printed. p357 (1067): 'अरक्षणकर्तृत्व-अभजनकर्तृत्वयोः' hyphen as printed.
