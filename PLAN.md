@@ -21,12 +21,13 @@ The text is Sanskrit in Devanagari. The PDFs are page scans with no text layer.
 | File | Covers | Size | Pages | Status |
 |---|---|---|---|---|
 | GEETA BHASHYA VOL-1 | Introduction (upodghata), chapter 1, chapter 2 verses 1 to 48 | 10.4 MB | 562 | Downloaded, OCR done |
-| GEETA BHASHYA VOL-2 | Rest of chapter 2, chapter 3 | 11.4 MB | ? | Over the 10 MB download limit |
-| GEETA BHASHYA VOL-3 | Chapters 4 to 8 | 12.4 MB | ? | Over the 10 MB download limit |
-| GEETA BHASHYA VOL-4 | Chapters 9 to 18 | 14.4 MB | ? | Over the 10 MB download limit |
+| GEETA BHASHYA VOL-2 | Rest of chapter 2, chapter 3 | 11.4 MB | 587 | Split in Drive (2 parts), downloaded |
+| GEETA BHASHYA VOL-3 | Chapters 4 to 8 | 12.4 MB | 638 | Split in Drive (2 parts), downloaded |
+| GEETA BHASHYA VOL-4 | Chapters 9 to 18 | 14.4 MB | 750 | Split in Drive (2 parts), downloaded |
 
-Volumes 2 to 4 need to be split in Drive into parts under 10 MB each (or uploaded
-in the chat) before they can be read here.
+Volumes 2 to 4 were over the connector's 10 MB download limit, so they were split
+in Drive with `tools/colab_split_pdfs.py` into two parts each and joined again here.
+The page numbers run on without a gap across each split.
 
 ### What is on each page
 
@@ -58,9 +59,9 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 
 ## Phases
 
-### Phase 0: Sources (in progress)
+### Phase 0: Sources (done)
 - Volume 1: downloaded, every page rendered and OCR'd (Sanskrit).
-- Volumes 2 to 4: waiting for split copies under 10 MB.
+- Volumes 2 to 4: split parts downloaded and joined (587, 638 and 750 pages); OCR running.
 
 ### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (starts now, volume by volume)
 1. **Segment** each volume into units: introduction sections and, for each
@@ -120,3 +121,5 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
 - 2026-12-27: Surveyed the repository (empty) and the four volumes. Volume 1
   downloaded and OCR'd (562 pages). Volumes 2 to 4 are over the 10 MB download
   limit. Plan written; Phase 1 started on volume 1.
+- 2026-12-27: Volumes 2 to 4 split in Drive by the Colab script (2 parts each),
+  downloaded, joined and checked for continuity at each split. 2,537 pages in all.
