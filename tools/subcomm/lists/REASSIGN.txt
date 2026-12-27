@@ -316,3 +316,4 @@ v2 bhavadipika 883 (p393) includes ननु न चक्राप्रवृ�
 v2 bhavadipika 931 (pp413-415) includes the unlabelled ननु आत्मा वा and नन्वेवं प्रकृतेऽपि paragraphs; printed readings kept: अक्षरब्दस्य, परमर्शाच्च, परमार्शाच्च, बह्म, the dotted line and (अ.व्या. १-१-१९८)
 v2 bhavadipika 939 (pp417-418): print damaged at न्यायबाह्यमिति (reads like न्याय?ाह्य) and तथा (split), typed as the evident word; परमर्शस्येति kept as printed. 947 (pp421-422) includes the unlabelled नन्वत्र सृष्टेः paragraph; damaged एव् typed as एवम्; the repeated सहाभिधानाद् एकप्रकरणे kept as printed
 v2 bhavadipika 963 (pp427-428) includes the unlabelled भाष्ये अभिव्यक्त्यर्थानीत्यादि paragraphs; printed उदाहृश्रुतावेव and अन्वयव्याप्त्यामेव kept
+v2 bhavadipika 979 is p434 only; 985 p435; 993 pp436-437
