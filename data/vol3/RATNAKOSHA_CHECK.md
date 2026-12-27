@@ -90,3 +90,5 @@ p583 सामाधिकरण्ये, शतृशनचौ, आकार �
 p597 व तम इतीति printed, kept
 p599 उचिक्रमिषु: print reads उचिक्रमिपु? typed उचिक्रमिषु CHECK
 GAP: book pp 582-583 (between PDF 600 and 601) missing: rest of the 8.10 commentaries, Ratnakosha on 8.10 second bhashya lost
+p605 सध्येयं, योगभरण printed, kept
+p613 आब्रह्मभवनात्, पृथिव्यसम्बन्धिनां, अर्वाक्तना printed, kept

@@ -79,3 +79,5 @@ v3 block 1157 (p381): Ratnakosha on verse 6.46, printed before verse 6.47 and th
 1559 (new id; pp526-527, unlabelled गीताक्षरार्थस्तु on 8.1 printed after the verse, before the joint 8.1-2 bhashya) -> 8.1-2.0
 1582 pages 532,533 (crop missed p533 part)
 1622 pages 549-552 (p553 is Bhavadipika)
+1770 (pp605-606, गीताक्षरार्थ on 8.12 printed before verse 13 and the joint bhashya) -> 8.12-13.0
+1791 crop was the bhashya; piece typed from page p609 bottom, p610 top
