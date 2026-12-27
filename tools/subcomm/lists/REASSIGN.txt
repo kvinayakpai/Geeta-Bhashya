@@ -67,3 +67,4 @@ v3 p365: Ratnakosha piece on 6.33 had no crop; typed from the page as block 1096
 v3 block 1101 (p366): Ratnakosha on verse 6.34, printed before verse 6.35 and the joint 6.34-35 bhashya; anchored 6.34-35.0.
 v3 pp370-371: seven Ratnakosha pieces on verses 6.37-6.43, crop list had one box per page; split by heading: 1125 6.37.0, 1127 6.38.v, 1128 6.39.v, 1130 6.40.v (pp370-371), 1132 6.41.v, 1133 6.42.v, 1135 6.43.v.
 v3 block 1157 (p381): Ratnakosha on verse 6.46, printed before verse 6.47 and the joint 6.46-47 bhashya; anchored 6.46-47.0.
+1292,1294,1296 (p432, on verses 7.9, 7.10, 7.11 printed before the joint bhashya) -> 7.9-11.0

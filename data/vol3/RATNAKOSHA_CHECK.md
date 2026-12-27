@@ -67,3 +67,7 @@ p370-371: 'अश्वमेधादियाजिनाम्, ।' comma an
 p374-376 (1145): 'विहितोप्रत्ययान्तत्वात्', quote before 'लटः शतृ' closes after 'नकारात्', 'भावं प्राप्तशङ्कां' as printed. (Two 'प्राचीनटीकायां' paragraphs as printed.)
 p380 (1154): 'प्रणाडिकया', 'प्रयत्नाद्यतमानः' as printed. p381 (1157): ends 'उत्तमत्वात् ॥ ४६ ॥' as printed.
 p383-385 (1167): 'योजितं' (printed यांजितं?) typed योजितं -- CHECK; 'जड (न)' bracket as printed; ch6 colophon and closing verses typed.
+p424 अनुपङ्गसिद्धः printed (for अनुषङ्ग), kept
+p426 अवादिभोगात् printed (for अबादि), kept
+p427 अन्योन्यसमुचये printed, kept
+p432 अवादिनां printed, kept
