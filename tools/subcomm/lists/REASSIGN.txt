@@ -273,3 +273,6 @@ v2 bhavadipika 53: पामात्मानं, प्रविलयस्�
 v2 bhavadipika 71: भेदकारकत्वानङ्गीकरेण, प्रदेशाङ्गीकरेण, लङत्रेति kept as printed; 80: नचेर्थः as printed
 v2 bhavadipika 88: पारशार्यायणश्रुतौ, इश्वरः kept as printed
 v2 bhavadipika 105: इत्यर्थ. । as printed; 116: लिंग, नहवै kept as printed
+v2 bhavadipika 126: अन्यथानुपपत्येति, unclosed quote after दृष्टदेहेषु as printed; 134: राजसूयादिसल as printed
+v2 bhavadipika 143: unbalanced quotes, नासतीति as printed
+v2 bhavadipika 165: दुःखाभावःसिद्धे, सक्तिस्तुर्थम्, ब्रह्माणि kept as printed
