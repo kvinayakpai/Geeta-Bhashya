@@ -24,3 +24,4 @@ p137 ध्यानशब्दितोपसनाकर्म printed, kept;
 p147 तत्वोद्योतटीका printed, kept; p149 दुष्कीर्तिः checked against the page
 p152 मेरुसावर्णि. देवसावर्णि. (full stops) and वेदसावर्णीन्द्र printed, kept
 p157 दृष्टहानअदृष्टकल्पन, परिज्यत्य printed, kept; p157 क्व (ligature) checked against the page; p158 सम्भवद्विशेषणकानाम् ok
+p161 शरीरान्तर ग्रहण (space), नीलादेव्याः twice printed, kept; p163 कृत्यकृत्यमिवात्मभूः printed, kept
