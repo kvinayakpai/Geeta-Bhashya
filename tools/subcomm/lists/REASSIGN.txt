@@ -293,3 +293,5 @@ v2 bhavadipika 496 (pp226-227) includes the unlabelled ननु कथमयु
 v2 bhavadipika 525 (pp237-238) includes the unlabelled ननु चतुर्थाश्रम्येव and उत्तरमाह paragraphs; the printed = sign kept
 v2 bhavadipika 535 (p243) includes the unlabelled कामशब्दस्येति paragraph; 545 is p246 only (p247 is Vakyarthapradipa and Ratnakosha), includes अन्वयसमाप्तिमिति paragraph; 548 (pp248-249) includes the ज्ञानिन इति paragraph; scan gap book pp228-229 falls between PDF p246 and p247
 v2 bhavadipika 556 is p251 only; 565 (pp255-256) includes the two unlabelled ननु उमापति paragraphs
+v2 bhavadipika 593 (pp268-269) includes the unlabelled ननु योऽसौ paragraph; 602 (p272) includes ननु भाष्ये सुवर्णरूपत्वम् paragraph
+v2 bhavadipika 611 (pp279-281) includes the unlabelled paragraphs through भाष्ये सौभगमिति, before भावप्रकाशः
