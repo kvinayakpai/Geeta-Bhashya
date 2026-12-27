@@ -291,3 +291,4 @@ v2 bhavadipika 458 is p212 only; includes the unlabelled paragraphs ननु �
 v2 bhavadipika 486: सर्वदुखानां kept as printed
 v2 bhavadipika 496 (pp226-227) includes the unlabelled ननु कथमयुक्तस्य paragraph; पृथग्घ्यप्रतिबन्ध kept as printed
 v2 bhavadipika 525 (pp237-238) includes the unlabelled ननु चतुर्थाश्रम्येव and उत्तरमाह paragraphs; the printed = sign kept
+v2 bhavadipika 535 (p243) includes the unlabelled कामशब्दस्येति paragraph; 545 is p246 only (p247 is Vakyarthapradipa and Ratnakosha), includes अन्वयसमाप्तिमिति paragraph; 548 (pp248-249) includes the ज्ञानिन इति paragraph; scan gap book pp228-229 falls between PDF p246 and p247
