@@ -34,3 +34,6 @@ p190 संयमन्तः printed, kept
 p192 ञ, म, ङ,णनानां printed, kept; p193 मत्स्यविशेषो मकरः किल मकरो भवति printed, kept; p194 सर्व वाग्व्याख्येयत्वात् printed, kept
 p197 विहिताणुप्रत्ययस्य, जि,मि printed, kept
 p201 इत्यवातारयन् printed, kept
+p204 पृथू राजा printed, kept
+p207 स्थितेरिति भाव (no visarga) printed, kept
+p209 हि भेदे printed, kept

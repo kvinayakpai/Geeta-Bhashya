@@ -102,3 +102,4 @@ New id 429: unlabelled गीताक्षरार्थ on 10.17 (p172), anc
 462 -> 10.27.v; 463 -> 10.28.v; 464 -> 10.29.v (pages 190 only); 465 -> 10.30.v
 475 -> 10.32.v; 476 -> 10.33.v (pages 194 only); 477 -> 10.34.v; 478 -> 10.35.v; 479 -> 10.36.v
 495 includes the unlabelled 10.37 गीताक्षरार्थ on p200; 497 -> 10.38.v (p200 only); 498 -> 10.39.v
+531 ends with the closing verse and the ch10 colophon (p214 top)
