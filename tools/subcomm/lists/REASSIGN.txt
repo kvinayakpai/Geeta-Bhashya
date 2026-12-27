@@ -318,3 +318,4 @@ v2 bhavadipika 939 (pp417-418): print damaged at न्यायबाह्य�
 v2 bhavadipika 963 (pp427-428) includes the unlabelled भाष्ये अभिव्यक्त्यर्थानीत्यादि paragraphs; printed उदाहृश्रुतावेव and अन्वयव्याप्त्यामेव kept
 v2 bhavadipika 979 is p434 only; 985 p435; 993 pp436-437
 v2 bhavadipika 1003 is p440 only, includes the unlabelled इत्यत्र दर्शनमात्रग्रहणात् paragraph; 1012 (p443) printed सम्भबन्धः kept
+v2 bhavadipika 1030 (pp448-449) includes the unlabelled सप्तमीसमास इति paragraph; printed मात्रार्तक, अन्यत्रेत्यनेनेव kept. 1040 (p451) printed शतरिद्विजस्य kept
