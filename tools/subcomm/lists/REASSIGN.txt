@@ -434,3 +434,5 @@ v3 bhavadipika 1603 (p542); printed "मूतभावशब्द", "करश
 v3 bhavadipika 1613 (pp545-546) includes unlabelled ननु क्षरः सर्वाणि paragraph; printed "यदुद्भवं" kept
 v3 bhavadipika 1632 (pp555-556)
 v3 bhavadipika 1641 (p558) includes quoted half-verse printed with dots (kept as printed); printed "एतस्यअक्षरस्य प्रशासनेप्रेरणे" kept
+v3 bhavadipika 1650 (pp561-562) includes quoted verse and unlabelled प्रयोजनान्तरमिति paragraph; printed "इत्यत पृथगिति", "प्रवर्तका वक्तव्य" kept
+v3 bhavadipika 1658 (p565)
