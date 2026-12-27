@@ -431,3 +431,6 @@ v3 bhavadipika 1566 (pp528-529); ch 8 has no opening verse in this edition
 v3 bhavadipika 1584 (pp533-534)
 v3 bhavadipika 1594 (pp538-539) includes unlabelled प्रसक्तिरिति paragraph; printed "प्रतिपाद्यःवक्तव्यः", "स्वमी" kept
 v3 bhavadipika 1603 (p542); printed "मूतभावशब्द", "करशब्दभिप्रायः", "केवलात्मोपकाकत्वात्", "सृष्ट्यदिरूप" kept
+v3 bhavadipika 1613 (pp545-546) includes unlabelled ननु क्षरः सर्वाणि paragraph; printed "यदुद्भवं" kept
+v3 bhavadipika 1632 (pp555-556)
+v3 bhavadipika 1641 (p558) includes quoted half-verse printed with dots (kept as printed); printed "एतस्यअक्षरस्य प्रशासनेप्रेरणे" kept
