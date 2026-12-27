@@ -335,3 +335,4 @@ v2 bhavadipika 1221 (p532): printed विलणम् and सति (for इत
 v2 bhavadipika 1233 is p538 only, includes the unlabelled केचित्तु and अपरोक्षपद paragraphs; printed अवग्राह्यम् and the stray quote after प्रमेयम् kept. 1243 is p540
 v2 bhavadipika 1261 is p545 only
 v2 bhavadipika 1274 (pp553-554) includes the unlabelled तत्र ज्ञापकमाह, सांव्यावहारिक, ननु तर्हि बहवः and कर्मकारणाः paragraphs; printed सांव्यावहारिक, एवमनुवदीति, अथेतिशब्देन kept
+v2 bhavadipika 1284 (p558) includes the unlabelled ननु पूर्वं कामस्य paragraph; printed कामजन्यत्वनयमः kept. 1293 is p561 only, includes the unlabelled ननु पुरोक्तं paragraph
