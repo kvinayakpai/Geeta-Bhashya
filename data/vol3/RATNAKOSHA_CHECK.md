@@ -18,3 +18,15 @@ p146 (388): 'अत्र श्लोके' (printed श्लोक), 'मु
 p153 (415): 'परोक्ष्यतयोपदेक्ष्यामी' as printed. p154 (422): 'प्राचीनटीकात', 'भविष्यदर्थकलटः', 'वर्तमानार्थकलटा', 'वन्धुविषय' (printed व) -- typed बन्धु, CHECK.
 p155-157: 'प्रत्याय्यते', 'उत्तरपूर्वाघयोरश्लेषविनाशौ', 'अत्रोक्तमस्ति' as printed.
 p159 (451): 'इत्यैकपद्याश्रयणेनाह', 'भावरत्नसमाख्यायां' as printed; ch4 colophon typed.
+p162 (462): 'द्व्यंशश्चायमिति', 'न्यायदीपिकातोऽवसेयः' as printed. p164 (469): 'वर्णविशेषवद्वचन', 'कर्षत्यरीनिति' opening quote not closed, as printed.
+p166-167 (477): 'गीताश्लोकाक्षरार्थस्तु' paragraph kept inside the piece; 'अङ्गहैन्य' as printed. p169-170 (487): 'निश्श्रेयसकरावुभौ', 'भिन्नपुन्निष्ठत्वाभिप्रायेण' as printed.
+p173-174 (496): 'मयूरव्यंसकादित्वात्', 'हरिभक्ति इतरविरक्त्योरेव' as printed. p177 (507): 'परोक्तार्थस्या- प्रतीतेः' line-break hyphen dropped.
+p182-184 (524): opening quote of 'नोपतिष्ठति' missing, as printed; 'कीदृश्य', 'याजमान्येन', 'मा मैव' as printed.
+p186 (535): 'चेव' as printed; closing quote missing after 'मार्गते ॥', as printed. p189 (544): 'जनमानन', 'इत्येतस्मिन्नर्थे' (line break), as printed.
+p191 (552): 'प्रत्यव्यवहितसाधनत्वं', 'स्वामिनः' as printed. p193-194 (562): 'बहुमानविरुद्धत्वात्' (printed बहुमान), 'स आत्म....' as printed.
+p196 (571): 'विष्णुनार्थेष्वीरितानि' quote not closed, as printed. p199 (581): 'स्वातन्त्र्यमभिसन्धाय' as printed (not अनभिसन्धाय).
+p200 (591): 'बुद्ध्यत अनया' as printed. p202 (599): 'व्रतयाञ्चयोः' as printed (व्रतयाञ्चयोः).
+p204 (607): 'अकर्मत्वदर्शिनेन' as printed. p206-207 (616): stray '।' before 'प्राचीनटीकारीत्या' as printed; 'प्रतिबिम्ब', 'बिम्बाधीनत्वात्' as printed here (ब).
+p209 (626): 'तन्निवर्तकत्वादृष्टेर्', 'पराणुद्य' as printed. p213 (633): opening quote before 'तमेवं' closes after 'सिद्धः', as printed.
+p215 (642): 'अपरोक्षज्ञाना-व्यवहित' printed with a hyphen mid-line; typed joined. p217 (650): 'स्थितिः पार्थः' as printed.
+p219 (658): 'बाह्यस्पर्शेषु ’इति' spacing and 'प्रहृष्येत् प्रहर्षं प्राप्नुयात्' (no negation) as printed. p222 (669): 'निर्देशनात्माभिन्नस्यापि' as printed.
