@@ -297,3 +297,4 @@ v2 bhavadipika 593 (pp268-269) includes the unlabelled ननु योऽसौ
 v2 bhavadipika 611 (pp279-281) includes the unlabelled paragraphs through भाष्ये सौभगमिति, before भावप्रकाशः
 v2 bhavadipika 621 (pp288-289) includes the unlabelled समाधानान्तरमाह, यद्वा and नञः paragraphs; printed + and = signs kept
 v2 bhavadipika 631 (pp294-295) includes the unlabelled ननु पुराऽतुलो paragraph
+v2 bhavadipika 640 (pp300-301) includes the विमोहसि paragraph, the closing verse and the chapter 2 colophon; षद स्वप्ने, धौ, शीयति kept as printed
