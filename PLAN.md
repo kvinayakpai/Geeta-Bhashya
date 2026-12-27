@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-27 18:27 UTC, after commit "Ratnakosha vol 3: chapter 8, verses 11 to 16, in Kannada script".
+Last updated: 2026-12-27 18:28 UTC, after commit "Ratnakosha vol 3: chapter 8, verses 17 to 24 (first part), in Kannada script".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -25,11 +25,11 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavabodha (Raghuttamatirtha, sub-commentary) | all 18 chapters (vol 1: 75, vol 2: 102, vol 3: 107, vol 4: 150) | not started on the page; vol 1 meanings 39 of 75 drafted in `data/vol1/bhavabodha_meanings_kn.json`, not built |
 | Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
 | Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
-| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 7 (vol 1: 169, vol 2: 149, vol 3 so far: 230) | not started |
+| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 7 (vol 1: 169, vol 2: 149, vol 3 so far: 236) | not started |
 
 ### Where the Ratnakosha typing stopped
-- Volume 3 (chapters 4 to 8) is typed through 8.16: last block 1806 (PDF pp 613-614).
-- Next block: 1817 (8.17, PDF pp 618-619), then 1822, 1824 (p 620 has two headings), 1830, 1837, 1844, 1852, 1861, 1865, 1867 (p 634 has two), 1873, 1880 (last vol 3 block, end of chapter 8).
+- Volume 3 (chapters 4 to 8) is typed through 8.24 (first piece): last block 1852 (PDF pp 625-626).
+- Next block: 1861 (8.24, PDF pp 629-632), then 1865, 1867 (p 634 has two headings), 1873, 1880 (last vol 3 block, end of chapter 8, with colophon).
 - Then volume 4 (chapters 9 to 18): 436 blocks in `tools/subcomm/lists/v4_ratnakosha_cf.txt`.
 
 ### What is left, in order
