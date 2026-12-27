@@ -248,3 +248,7 @@ v1 bhavadipika 513: सिद्धार्थताया, प्रतिब�
 v1 bhavadipika 537: कुघोः किः, इषुधीर्युगपच्चकर्ते kept as printed
 v1 bhavadipika 578: क्रमेनं, अविनाशित्त्वादिना kept as printed; 596: निमित्तैश्चा विनाशिनोऽपि as printed
 v1 bhavadipika 604: नेनमिति, वैय्यर्थ्यमितित्यर्थः, इत्यदिना kept as printed; 612: अर्थभेदमाहेत्यर्थ ॥ as printed
+v1 bhavadipika 619: कथमनेनपुनरुक्तिदोषपीरहार, भिन्न-भिन्न kept as printed; 625: अवदातत्वदिधर्म as printed
+v1 bhavadipika 633: प्रतिबिम्बत्वाङ्गीकारेंऽशत्वेन as printed; 641: अभेदभेदकार्यकारी as printed
+v1 bhavadipika 650: कर्मधारयांगीकारे kept as printed; 657: काल्पनित्वकल्पनम् as printed
+v1 bhavadipika 665: unclosed quote after यदत्यन्तविघातकम् as printed; 672: मोक्षस्यान्तत्वन्मोक्षादित्वेन, unbalanced quotes as printed
