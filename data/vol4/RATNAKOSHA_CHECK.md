@@ -37,3 +37,5 @@ p201 इत्यवातारयन् printed, kept
 p204 पृथू राजा printed, kept
 p207 स्थितेरिति भाव (no visarga) printed, kept
 p209 हि भेदे printed, kept
+p215 ॥ १३ ॥ printed at end of ch11 intro piece, kept; p216 इति. (full stop) printed, kept
+p220 इडोपहुतं printed, kept; p222 परव्याख्यान, ‘विश्वत’ printed, kept
