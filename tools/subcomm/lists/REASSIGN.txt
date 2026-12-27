@@ -405,3 +405,7 @@ v3 bhavadipika 1304 (pp434-435); printed "भोगव्दार्थ इत�
 v3 bhavadipika 1312 (p446); printed "शङ्कि तुः" kept
 v3 bhavadipika 1322 (pp450-451); printed "स्वप्र सति" read as स्वप्न
 v3 bhavadipika 1329 (p452)
+v3 bhavadipika 1338 (p453); printed "सर्वभूतस्थामात्मानम्" kept
+v3 bhavadipika 1347 (p456); printed "निर्वृतानाम्", "ऐक्यपदेशस्य", "तथौ" kept
+v3 bhavadipika 1356 (p458); printed "तादात्यं" kept
+v3 bhavadipika 1365 (p462)
