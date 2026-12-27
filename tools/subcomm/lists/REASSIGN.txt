@@ -345,3 +345,4 @@ v3 bhavadipika 40 (pp28-29) includes the unlabelled ज्ञाताशय इ
 v3 bhavadipika 49 is p34 only, includes the unlabelled ननु द्वितीयाध्यायान्ते paragraph; 57 p38
 v3 bhavadipika 80 is p45 only, includes the unlabelled ननु अजोऽपि paragraph; 90 p49
 v3 bhavadipika 120 (p60) includes the unlabelled ननु कर्मणा यमभिप्रैति paragraph; 130 (p64) includes the unlabelled ननु त्रैविद्याश्चेत् paragraph; printed मद्भोक्त्व्य kept
+v3 bhavadipika 157 (pp75-76) includes the unlabelled निर्देशेति paragraph and its verse
