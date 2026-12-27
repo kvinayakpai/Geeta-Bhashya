@@ -355,3 +355,5 @@ v3 bhavadipika 367 (p140) includes the unlabelled अध्याहाराद
 v3 bhavadipika 376 (p143) includes unlabelled ननु paragraph, printed trailing ॥ ३०–३१ ॥ । kept; 389 is p146 only, includes unlabelled ततश्चायं paragraph
 v3 bhavadipika 398 (p149) includes unlabelled साधनप्रकार and एवमितीति paragraphs, printed "थासादेशे." stop kept; 408 is p151 only
 v3 bhavadipika 452 (pp159-160) ch 4 end, closing verse and colophon included
+v3 bhavadipika 463 (p163) ch5 opening verse included, unlabelled भाष्ये paragraph included; 478 is p167 only, includes unlabelled ननु paragraph
+v3 bhavadipika 488 is p170 only; 497 is p174 only, includes unlabelled तत्समर्थे paragraph (p175 अक्षरार्थस्तु paragraph is already in the Ratnakosha, not repeated)
