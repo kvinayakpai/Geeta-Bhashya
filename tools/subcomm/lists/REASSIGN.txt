@@ -97,3 +97,4 @@ p619 and p620: the same गीताक्षरार्थ on 8.19 is printed 
 408 pages set to 165 only; 409 -> 10.9.v, 410 -> 10.10.v, 411 -> 10.11.v (three pieces on p166 split by the page image)
 419 pages 168-169 only; 422 -> 10.13.v, 423 -> 10.14.v, 424 -> 10.15.v (p171 shared crop split by page image)
 New id 429: unlabelled गीताक्षरार्थ on 10.17 (p172), anchored 10.17.v
+439 -> 10.19.v; 440 -> 10.20.v, pages 177 only (p177 shared crop split by page image)
