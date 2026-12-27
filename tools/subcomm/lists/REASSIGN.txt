@@ -252,3 +252,6 @@ v1 bhavadipika 619: कथमनेनपुनरुक्तिदोषपी
 v1 bhavadipika 633: प्रतिबिम्बत्वाङ्गीकारेंऽशत्वेन as printed; 641: अभेदभेदकार्यकारी as printed
 v1 bhavadipika 650: कर्मधारयांगीकारे kept as printed; 657: काल्पनित्वकल्पनम् as printed
 v1 bhavadipika 665: unclosed quote after यदत्यन्तविघातकम् as printed; 672: मोक्षस्यान्तत्वन्मोक्षादित्वेन, unbalanced quotes as printed
+v1 bhavadipika 681: मीमासाया as printed; 690: बहतरो, काचकं, unbalanced quotes as printed
+v1 bhavadipika 752: प्रतिपन्निति, गुणोकर्ष kept as printed
+v1 bhavadipika 773: प्रत्ययाश्रवणादित्यर्थ । as printed
