@@ -424,3 +424,6 @@ v3 bhavadipika 1491 (p506)
 v3 bhavadipika 1502 (p508)
 v3 bhavadipika 1517 (p512)
 v3 bhavadipika 1526 (p513)
+v3 bhavadipika 1537 (p516) includes unlabelled ननु ममुक्षोः paragraph; printed "ममुक्षोः" kept
+v3 bhavadipika 1544 is p520 only; includes quoted verse and इति तृतीयस्कन्ध paragraph; printed "तृीयस्कन्ध", "लक्षणवैकल्यं लक्षणवैकल्यापादकम्" kept
+v3 bhavadipika 1550 (pp523-524) includes ch 7 closing verse and colophon
