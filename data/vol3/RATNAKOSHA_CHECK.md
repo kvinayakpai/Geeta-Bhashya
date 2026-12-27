@@ -73,3 +73,5 @@ p427 अन्योन्यसमुचये printed, kept
 p432 अवादिनां printed, kept
 p437 पूवमिन्द्रशब्देन printed, kept
 p450 piece ends ॥ ८-१० ॥ as printed (on 7.9-11)
+p473 नस्यैव तद्यथा printed (line end unclear: नस्यैव / तस्यैव), kept as read CHECK
+p474 वहुतरज्ञान printed, kept
