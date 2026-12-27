@@ -416,3 +416,5 @@ v3 bhavadipika 1411 (pp478-479) includes unlabelled मूढत्वे, न�
 v3 bhavadipika 1421 (pp484-485) includes quoted verse, अत्र भगवदप्रपत्तिकर्तारो and एते धर्मा paragraphs; printed "सति पदद्वयम्" kept
 v3 bhavadipika 1435 (pp490-491) includes unlabelled न सिद्ध्यतीति and न च कोपधादेः paragraphs; printed "पूरण्यामूपूरणार्थकाः", "भाव्ये", "सत्येव", "इ सूत्र" kept
 v3 bhavadipika 1446 (p494)
+v3 bhavadipika 1453 (p495); printed "स्वाभाव" kept
+v3 bhavadipika 1462 (pp497-498)
