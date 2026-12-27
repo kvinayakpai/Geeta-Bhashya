@@ -453,3 +453,5 @@ v3 bhavadipika 1767 (p605); printed "मुक्तिः प्राप्त
 v3 bhavadipika 1777 (p607)
 v3 bhavadipika 1785 (pp608-609) includes unlabelled धारणेति paragraph; printed "हृञ्हरणे", "सम्पूर्ताविव" kept
 v3 bhavadipika 1792 (p610); printed "नित्यापायत्वेनेति", "नित्यम्अहरहः" kept
+v3 bhavadipika 1799 (p611)
+v3 bhavadipika 1807 (pp614-615) includes quoted verse and unlabelled इति वचनबलात्, अत्र यद्यपि, यद्यपीत्यादि, केचित्तु paragraphs; printed "अपुनरवृत्तिलोकानाम्", "अजनात्" kept
