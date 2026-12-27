@@ -29,3 +29,5 @@ p168 मनप्रत्यय (for मन्प्रत्यय) printed, k
 p174 इदं तु ... व्याख्यानं तु printed, kept; p175 भवनात्, शंक्यम् printed, kept
 p177 एतावच्छृणु, आदि मध्यम् printed, kept
 p180 विष्णु,कपिल,व्यास,राम,वासुदेव (commas without spaces) printed, kept; p181 कर्त्रर्थक्नु, णिजन्तर्भावे read; p182 विष्णु, शब्दप्रवृत्ति printed, kept; p184 वायोस्सुतो printed, kept
+p189 कपिलशब्दस्योक्ते, ऐश्वर्याद्य spacing, ॥ २६,३० ॥ printed, kept
+p190 संयमन्तः printed, kept
