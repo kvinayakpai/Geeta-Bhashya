@@ -271,3 +271,5 @@ v2 bhavadipika 19: कमर्फलात्, आर्जयतीर्थ�
 v2 bhavadipika 28: विशेषश्रुतेरेति, निरवकाशत्वादिर्थः, उपासनेक्तेः kept as printed; 34: स्यादिर्थस्य, प्रमाणमितत्वेन kept as printed
 v2 bhavadipika 53: पामात्मानं, प्रविलयस्योभाभ्याम् kept as printed
 v2 bhavadipika 71: भेदकारकत्वानङ्गीकरेण, प्रदेशाङ्गीकरेण, लङत्रेति kept as printed; 80: नचेर्थः as printed
+v2 bhavadipika 88: पारशार्यायणश्रुतौ, इश्वरः kept as printed
+v2 bhavadipika 105: इत्यर्थ. । as printed; 116: लिंग, नहवै kept as printed
