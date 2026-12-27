@@ -295,3 +295,5 @@ v2 bhavadipika 535 (p243) includes the unlabelled कामशब्दस्य
 v2 bhavadipika 556 is p251 only; 565 (pp255-256) includes the two unlabelled ननु उमापति paragraphs
 v2 bhavadipika 593 (pp268-269) includes the unlabelled ननु योऽसौ paragraph; 602 (p272) includes ननु भाष्ये सुवर्णरूपत्वम् paragraph
 v2 bhavadipika 611 (pp279-281) includes the unlabelled paragraphs through भाष्ये सौभगमिति, before भावप्रकाशः
+v2 bhavadipika 621 (pp288-289) includes the unlabelled समाधानान्तरमाह, यद्वा and नञः paragraphs; printed + and = signs kept
+v2 bhavadipika 631 (pp294-295) includes the unlabelled ननु पुराऽतुलो paragraph
