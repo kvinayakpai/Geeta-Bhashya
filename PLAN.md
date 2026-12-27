@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-27 18:49 UTC, after commit "Ratnakosha vol 4: chapter 10, verses 31 to 36, in Kannada script".
+Last updated: 2026-12-27 18:50 UTC, after commit "Ratnakosha vol 4: chapter 10, verses 37 to 40, in Kannada script".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -25,12 +25,12 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavabodha (Raghuttamatirtha, sub-commentary) | all 18 chapters (vol 1: 75, vol 2: 102, vol 3: 107, vol 4: 150) | not started on the page; vol 1 meanings 39 of 75 drafted in `data/vol1/bhavabodha_meanings_kn.json`, not built |
 | Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
 | Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
-| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 9 (vol 1: 169, vol 2: 149, vol 3: 241, vol 4 so far: 88) | not started |
+| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 9 (vol 1: 169, vol 2: 149, vol 3: 241, vol 4 so far: 93) | not started |
 
 ### Where the Ratnakosha typing stopped
 - Volume 3 (chapters 4 to 8) is complete, through the end of chapter 8 (last block 1880, PDF p 637, with the chapter 8 colophon).
-- Next block: 486 (10.37, PDF pp 196-197), then 495, 497, 498, 502 and on through chapters 10 to 18 in the order of `tools/subcomm/lists/v4_ratnakosha_cf.txt`. On pages with several short pieces (one per verse with no bhashya), split them from the page image and anchor each to its verse with `=N.M.v:`; a piece the block finder missed, or an unlabelled गीताक्षरार्थ paragraph, gets a new unused id (as 429 and 453).
-- Volume 4 (chapters 9 to 18) is typed through 10.36: last block 479 (PDF p 195). Chapter 9 is complete, with the chapter 9 colophon (block 324).
+- Next block: 508 (10.41, PDF pp 203-204), then 515 and on through chapters 10 to 18 in the order of `tools/subcomm/lists/v4_ratnakosha_cf.txt`. On pages with several short pieces (one per verse with no bhashya), split them from the page image and anchor each to its verse with `=N.M.v:`; a piece the block finder missed, or an unlabelled गीताक्षरार्थ paragraph, gets a new unused id (as 429 and 453).
+- Volume 4 (chapters 9 to 18) is typed through 10.40: last block 502 (PDF pp 201-202). Chapter 9 is complete, with the chapter 9 colophon (block 324).
 
 ### What is left, in order
 1. Ratnakosha vol 3: done (chapters 4 to 8; the 8.10 scan gap is marked).
