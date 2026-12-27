@@ -384,3 +384,4 @@ v3 bhavadipika 972 is p338 only; printed "युजूधात्वर्थ�
 v3 bhavadipika 997 p342; printed "पश्ययन्नित्यन्वयस्य" kept
 v3 bhavadipika 1016 (pp346-347); printed "न्यायादि भावः", "अपराक्षज्ञानिन", "मुमुक्षणेति" kept
 v3 bhavadipika 1025 is p348 only; printed "मनोनिग्रह" in 1034 kept
+v3 bhavadipika 1044 (pp352-353) includes quoted verse and unlabelled इति नवमस्कन्ध and अन्यथेति paragraphs; printed "इधति", "आकृतिगणश्चयम्", "विये" kept
