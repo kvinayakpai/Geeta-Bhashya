@@ -401,3 +401,7 @@ v3 bhavadipika 1258 (p423) printed "प्रकारणसमाप्ति" 
 v3 bhavadipika 1273 is p426 only; printed spacing "उपासनारूपार्था न्तरपक्षे", "शङ्क ते" kept
 v3 bhavadipika 1281 (p428)
 v3 bhavadipika 1289 (p431); printed "काम्यत व्युत्पत्त्या" kept
+v3 bhavadipika 1304 (pp434-435); printed "भोगव्दार्थ इत्यशयः", "युत्सुखं", "विषयोगः" kept
+v3 bhavadipika 1312 (p446); printed "शङ्कि तुः" kept
+v3 bhavadipika 1322 (pp450-451); printed "स्वप्र सति" read as स्वप्न
+v3 bhavadipika 1329 (p452)
