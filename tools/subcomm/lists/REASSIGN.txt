@@ -170,3 +170,10 @@ p548 ‘न तु भगवतः शरणागतिकथनम् ’ ि 
 1369, 1375 include the 15.5, 15.6 गीताक्षरार्थ
 p556 unlabelled ननु ‘शरीरं यत्’ paragraph after भावप्रकाश (no गीताक्षरार्थ label) left with Bhavaprakasha
 1389 includes the 15.7 and 15.8 गीताक्षरार्थ
+1397 includes the 15.9 गीताक्षरार्थ
+1404, 1410 include the 15.10, 15.11 गीताक्षरार्थ
+p567 व्याव्यारहो kept as printed
+1416 includes the 15.12 गीताक्षरार्थ; 1422 and 1424 are गीताक्षरार्थ only; 1424 anchored 15.14.v (no bhashya)
+1430 includes the 15.15 गीताक्षरार्थ
+1438 includes the 15.16 गीताक्षरार्थ
+1442-1445 are गीताक्षरार्थ for 15.17-20 (no bhashya), anchored .v; 1445 carries the ch15 colophon. p578 बुध्वेति kept as printed
