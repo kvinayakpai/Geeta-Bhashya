@@ -336,3 +336,4 @@ v2 bhavadipika 1233 is p538 only, includes the unlabelled केचित्त�
 v2 bhavadipika 1261 is p545 only
 v2 bhavadipika 1274 (pp553-554) includes the unlabelled तत्र ज्ञापकमाह, सांव्यावहारिक, ननु तर्हि बहवः and कर्मकारणाः paragraphs; printed सांव्यावहारिक, एवमनुवदीति, अथेतिशब्देन kept
 v2 bhavadipika 1284 (p558) includes the unlabelled ननु पूर्वं कामस्य paragraph; printed कामजन्यत्वनयमः kept. 1293 is p561 only, includes the unlabelled ननु पुरोक्तं paragraph
+v2 bhavadipika 1304 (p565): printed तूल्बकर्तृकत्वात् kept
