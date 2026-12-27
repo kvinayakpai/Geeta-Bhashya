@@ -122,3 +122,4 @@ New id 610 -> 11.16.4 (p238; the block finder missed it; the heading has no dash
 848 includes the 12.3-4 गीताक्षरार्थ (p339)
 851 (12.5 गीताक्षरार्थ, printed before the 12.5 bhashya) -> 12.5.0
 897 includes the brahmasutra गीताक्षरार्थ-style paragraph (p357, भाष्योदाहृतब्रह्मसूत्राक्षरार्थस्तु)
+905 pp360-362; 907/908 (12.6, 12.7 गीताक्षरार्थ, printed before the joint 12.6-7 bhashya) -> 12.6-7.0
