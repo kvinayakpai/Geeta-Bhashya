@@ -44,3 +44,4 @@ p227 प्राह, यादव ॥’इति printed, kept; p228 अवग
 p231 भगवद्रूपस्य. (full stop) printed, kept
 p241 प्रमाणान्तरसिद्धनां printed, kept
 p244 सप्तदशारत्नीत्वविधिः printed, kept
+p250 दिशो न जान इति printed, kept
