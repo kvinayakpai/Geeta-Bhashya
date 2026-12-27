@@ -352,3 +352,5 @@ v3 bhavadipika 267 (p114) includes the unlabelled अनभिमानम् pa
 v3 bhavadipika 294 is p121 only; 313 (p125) printed = sign in णीञ्= kept
 v3 bhavadipika 323 is p128 only, includes the unlabelled तिङाद्याख्यातार्थ paragraph
 v3 bhavadipika 367 (p140) includes the unlabelled अध्याहारादीति and परायणा paragraphs; printed = signs kept
+v3 bhavadipika 376 (p143) includes unlabelled ननु paragraph, printed trailing ॥ ३०–३१ ॥ । kept; 389 is p146 only, includes unlabelled ततश्चायं paragraph
+v3 bhavadipika 398 (p149) includes unlabelled साधनप्रकार and एवमितीति paragraphs, printed "थासादेशे." stop kept; 408 is p151 only
