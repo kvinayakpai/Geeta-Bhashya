@@ -30,3 +30,12 @@ p204 (607): 'अकर्मत्वदर्शिनेन' as printed. p206-
 p209 (626): 'तन्निवर्तकत्वादृष्टेर्', 'पराणुद्य' as printed. p213 (633): opening quote before 'तमेवं' closes after 'सिद्धः', as printed.
 p215 (642): 'अपरोक्षज्ञाना-व्यवहित' printed with a hyphen mid-line; typed joined. p217 (650): 'स्थितिः पार्थः' as printed.
 p219 (658): 'बाह्यस्पर्शेषु ’इति' spacing and 'प्रहृष्येत् प्रहर्षं प्राप्नुयात्' (no negation) as printed. p222 (669): 'निर्देशनात्माभिन्नस्यापि' as printed.
+p223 (674): quote opened before 'अन्यत् फलं' not closed, as printed. p226 (684): 'संन्यासार्थिनेति वेति' as printed.
+p228 (693): 'इति इत्यपि आहुः', 'अन्यत्रेतीति इत्यवतारयन् ॥' as printed. p232-233 (703): 'उपद्रव्यस्य', 'नाऽहत्य' as printed; piece ends without verse number (next: Bhavadipika).
+p235-237 (712): 'ज्योतिः भद्योतदृष्टिषु', 'अन्तर्जोतिरेव' (once, p236) typed अन्तर्ज्योतिरेव -- CHECK; piece ends without verse number (next: Bhavadipika).
+p241-243 (721): 'दर्शनस्पर्शसम्भाषाभ्यः', 'कार्यकालं संज्ञापरिभाषम्' as printed.
+p245-247 (730): 'विष्णुतत्त्वनिर्णयटीकायां च दोषाभावोऽपि' opening quote missing, as printed; 'तद्वत् अथार्थत्ववत्' (printed अथार्थत्ववत्) as printed; piece ends without verse number (next: Bhavadipika).
+p249-250 (737): 'लूनसंशयविपर्ययतादशायाम्', 'कर्तौ', 'सार्वज्ञं', 'ज्ञानिन' as printed.
+p251-252 (745): second paragraph (gita akshara meaning, no label) kept inside the piece. p252 (748): पद्भ्यासादप्रत्ययवशात् as printed; piece printed under verse 5.27, anchored to the 5.27-28 bhashya.
+p254-256 (756): 'प्राणायामः .......॥' line of dots as printed (verse half not given); 'अलग्नकं', 'बाधः ॥ यदि' as printed.
+p258-259 (766): 'ध्यानकर्माहेति', 'विद्यैव तु निर्धारणात्’' (opening quote missing), as printed; ch5 colophon typed.
