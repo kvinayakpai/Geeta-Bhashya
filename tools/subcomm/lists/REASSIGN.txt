@@ -422,3 +422,5 @@ v3 bhavadipika 1473 is p500 only; printed "प्रतीग्रहणेन"
 v3 bhavadipika 1481 (p503); printed "अनन्तपलस्य", "अनेनाच्यमानत्वात्" kept
 v3 bhavadipika 1491 (p506)
 v3 bhavadipika 1502 (p508)
+v3 bhavadipika 1517 (p512)
+v3 bhavadipika 1526 (p513)
