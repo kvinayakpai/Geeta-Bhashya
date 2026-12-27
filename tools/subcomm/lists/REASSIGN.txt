@@ -455,3 +455,5 @@ v3 bhavadipika 1785 (pp608-609) includes unlabelled धारणेति paragr
 v3 bhavadipika 1792 (p610); printed "नित्यापायत्वेनेति", "नित्यम्अहरहः" kept
 v3 bhavadipika 1799 (p611)
 v3 bhavadipika 1807 (pp614-615) includes quoted verse and unlabelled इति वचनबलात्, अत्र यद्यपि, यद्यपीत्यादि, केचित्तु paragraphs; printed "अपुनरवृत्तिलोकानाम्", "अजनात्" kept
+v3 bhavadipika 1818 (p619) includes quoted lines (printed "रात्रिश्च तावती..॥" kept); printed "इत्याभिधानात्", "महतत्त्वस्यापि", "१७,१९" kept
+v3 bhavadipika 1831 (p622)
