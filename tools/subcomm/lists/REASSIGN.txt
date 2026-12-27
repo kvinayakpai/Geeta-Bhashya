@@ -313,3 +313,5 @@ v2 bhavadipika 811: बन्धमाक्षापेक्षया and the 
 v2 bhavadipika 821 is p376 only; 850: बन्धकत्वादर्शनात्यत kept as printed
 v2 bhavadipika 859 (pp385-386) includes the unlabelled तस्येति paragraph
 v2 bhavadipika 883 (p393) includes ननु न चक्राप्रवृत्तिः paragraph; एवस्मत्कृत kept as printed; 892 (pp399-400) includes the unlabelled ननु यज्ञः पर्जन्यान्नत्वात् and ननु अभिमानिव्यपदेशस्तु paragraphs; the printed dotted line after सन्ति kept
+v2 bhavadipika 931 (pp413-415) includes the unlabelled ननु आत्मा वा and नन्वेवं प्रकृतेऽपि paragraphs; printed readings kept: अक्षरब्दस्य, परमर्शाच्च, परमार्शाच्च, बह्म, the dotted line and (अ.व्या. १-१-१९८)
+v2 bhavadipika 939 (pp417-418): print damaged at न्यायबाह्यमिति (reads like न्याय?ाह्य) and तथा (split), typed as the evident word; परमर्शस्येति kept as printed. 947 (pp421-422) includes the unlabelled नन्वत्र सृष्टेः paragraph; damaged एव् typed as एवम्; the repeated सहाभिधानाद् एकप्रकरणे kept as printed
