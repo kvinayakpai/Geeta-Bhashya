@@ -86,3 +86,4 @@ p619 and p620: the same गीताक्षरार्थ on 8.19 is printed 
 1865 -> 8.25.v, 1867 -> 8.26.v (no bhashya on 8.25, 8.26), 1880 -> 8.28.v with ch8 colophon
 18 -> 9.2.0 (piece on verse 9.2, after the राजविद्या bhashya)
 39 -> 9.3.v (verse 9.3 has no bhashya)
+191 -> 9.14.v (gita aksharartha on 9.14, which has no bhashya)

@@ -14,3 +14,5 @@ p72 सप्तमाध्यये, भूतशब्दमहच्छब�
 p77 ऐकपद्येन printed, kept; p78 रुग्मिणि printed, kept
 p82 कलेबरम्, प्रधानपरयो printed, kept; p83 तद्वध तस्य printed, kept
 p88 सम्भवनाविषय printed (heading), kept
+p91 तेभ्योन्येषां printed, kept
+p94 लोकानुकूलत्व अननुकूलत्व printed, kept; p95 अधीशो तुरीयशिवे printed, kept
