@@ -333,3 +333,4 @@ v2 bhavadipika 1191 is p521 only
 v2 bhavadipika 1202 (p525) printed सूचियितुं kept; 1211 (pp528-529) includes the unlabelled ननु तर्हि and नन्वनेकार्थेषु paragraphs
 v2 bhavadipika 1221 (p532): printed विलणम् and सति (for इति) kept
 v2 bhavadipika 1233 is p538 only, includes the unlabelled केचित्तु and अपरोक्षपद paragraphs; printed अवग्राह्यम् and the stray quote after प्रमेयम् kept. 1243 is p540
+v2 bhavadipika 1261 is p545 only
