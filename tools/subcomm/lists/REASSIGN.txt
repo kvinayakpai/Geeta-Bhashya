@@ -119,3 +119,5 @@ New id 610 -> 11.16.4 (p238; the block finder missed it; the heading has no dash
 795 pp305-308 (p309 is Bhavadipika); अम्भ्रणी as printed (pp305, 307)
 824 includes the 12.1 गीताक्षरार्थ (pp325-326)
 827 -> 12.2.v (p328 only); 833 runs pp330-333 (block finder stopped at p331)
+848 includes the 12.3-4 गीताक्षरार्थ (p339)
+851 (12.5 गीताक्षरार्थ, printed before the 12.5 bhashya) -> 12.5.0
