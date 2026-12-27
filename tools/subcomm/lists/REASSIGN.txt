@@ -127,3 +127,4 @@ New id 610 -> 11.16.4 (p238; the block finder missed it; the heading has no dash
 950/951/952 -> 12.13.v/12.14.v/12.15.v; 953 (12.16 गीताक्षरार्थ, printed before the joint 12.16-17 bhashya) -> 12.16-17.0
 967 includes the 12.17 गीताक्षरार्थ (p385); 969/970 -> 12.18.v/12.19.v
 976 includes the 12.20 गीताक्षरार्थ, closing verses and the ch12 colophon (pp389-391)
+988 (gloss on Arjuna question, edition 13.1, no repo verse) -> 13.0.0; 989/990 (edition 13.2, 13.3) -> 13.1.v/13.2.v; 991 (edition 13.4) -> 13.3.0
