@@ -343,3 +343,4 @@ v2 bhavadipika 1371 (p584): printed तातरम्योक्तेरत�
 v3 bhavadipika 13 (pp19-20) starts at the ch 4 opening verse under the heading श्रीनिवासतीर्थविरचिता भावदीपिका (heading not typed); 23 is p25 only, includes the unlabelled ननु लोकेऽस्मिन् paragraph
 v3 bhavadipika 40 (pp28-29) includes the unlabelled ज्ञाताशय इति paragraph
 v3 bhavadipika 49 is p34 only, includes the unlabelled ननु द्वितीयाध्यायान्ते paragraph; 57 p38
+v3 bhavadipika 80 is p45 only, includes the unlabelled ननु अजोऽपि paragraph; 90 p49
