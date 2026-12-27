@@ -1,0 +1,69 @@
+v3 block 159 (p76 only; p77 crop is bhashya, 'अन्ये तु राजससात्त्विकेष्विव...') is the continuation of the भावप्रकाशः (कृ.टि.) piece just before it on p76, not Bhavabodha. Append it to that Bhavaprakasha piece.
+v1 bhavadipa blocks 76,105,114,399,505,555,561,586,696,730,779,881,909,934 are headed भावदीपिका (Srinivasatirtha), not भावदीपः: skip them for Bhavadipa; typed ones are held in sb/v1_bhavadipika_hold.txt as add.py lines with forced anchors (pipe into add.py 1 bhavadipika). Check v3 332 and v4 1776 the same way.
+v1 block 586 (p371) is Bhavadipika 'अतिभिन्नत्वाभावादिति ...' under heading भाबदीपिका low on p371; its montage crop wrongly showed the Ratnakosha piece above it. Crop it afresh when doing Bhavadipika.
+v1 block 934 (p511) montage crop showed block 932's text; the Bhavadipika piece on p511 must be cropped afresh.
+v2 bhavadipa 1010 p442: crop includes Ratnakosha + following para ('भाष्ये निमित्तपदेन...') - check owner when doing ratnakosha
+v3 bhavadipa block 69: auto crop showed Bhavadipika (श्री.टि.) p40 top; Bhavadipa typed from p40 line 'अनेनेति' + p41 top. Nothing to move.
+v3 bhavadipa 332 (p130-131) confirmed Bhavadipika; held in sb/v3_bhavadipika_hold.txt (anchor 4.25.1)
+v3 bhavadipa 720 (p241): crop also held Ratnakosha + its continuation para; only first para typed
+v3 bhavadipa 1398 (p472): crop also held Ratnakosha with continuation paras; only first para typed
+v3 p601-602 top: text continuing from scan gap (book pp 582-583), commentary label lost in gap; NOT Bhavadipa (bhavadipa 1758 typed p600 only). Check owner when doing Bhavadipika/Ratnakosha.
+v3 bhavadipa 1782: auto crop showed Bhavadipika p607 top (belongs to bhavadipika pipeline); Bhavadipa typed from p607 'क्विति' + p608 top. Also p602 'गीताक्षरार्थस्तु' para (from gap) not Bhavadipa.
+v3 bhavadipa 1836 (p622) and 1843 (p623): auto crops showed Bhavadipika (belongs to bhavadipika pipeline); Bhavadipa retyped from correct lines
+v4 bhavadipa 16: auto crop showed Bhavadipika invocation p31; Bhavadipa typed from p31 'राज्ञी चासाविति' + p32 top. v4 43 (p45): crop also held Bhavadipika para; only first para typed
+v4 bhavadipa 319 duplicates 318 (same crop, p130); 318 typed, 319 skipped
+v4 bhavadipa 399 (p162): crop also held Ratnakosha para; only first para typed
+v4 bhavadipa 529: p212 continuation is Bhavadipika (10.42, starting p211 'तर्हि तदुक्तिवैयर्थ्यम्'); Bhavadipa typed p211 only with ch10 colophon
+v4 p393 (13.1): unlabelled paragraph after Bhavadipa 983 ('॥ विविच्य दर्शनापेक्षया ... गौणोत्र क्त्वाप्रत्यय इति ॥'), before Ratnakosha; owner unknown, not typed as Bhavadipa
+v4 bhavadipa 1005: p404 continuation is Ratnakosha; Bhavadipa typed p403 only
+v4 bhavadipa 1079 (p426): crop included Ratnakosha + its continuation; typed Bhavadipa paragraph and the following unlabelled 'यादृक् च' paragraph (style matches Bhavadipa; check)
+v4 bhavadipa 1175: auto crop was Bhavadipika (p467 top, 27-29; held in sb/v4_bhavadipika_hold.txt); real Bhavadipa is p467 bottom 'अन्यथाऽऽहेति' (13.30) typed under 1175
+v4 bhavadipa 1305 (p515): crop also held Ratnakosha and 'गीताक्षरार्थस्तु' paragraphs; only Bhavadipa + ch14 colophon typed
+v4 bhavadipa 1437 (p574): crop continued into Ratnakosha and its continuation; only Bhavadipa + ch15 colophon typed
+v4 bhavadipa 1450 (p580): crop continued into Ratnakosha; only first para typed
+v4 bhavadipa 1733: auto crop was Bhavadipika (p687 top, ends ११; held with anchor 18.11.0); real Bhavadipa p687 bottom 'संसारनिवृत्तिरेवेति' + p688 top typed under 1733 (18.12.0)
+v4 bhavadipa 1776: auto crop was Bhavadipika (p701, held, 18.16.0); real Bhavadipa p701 'निन्दोपपादनयेति' typed under 1776
+v4 bhavadipa 1750 (p694): second unlabelled paragraph '॥ अधिष्ठानादीनामिति ...' is printed again inside Bhavadipa 1758 (p697); not typed under 1750
+v4 bhavadipa 1781 (p702): crop continued into Ratnakosha and 'गीताक्षरार्थस्तु'; only first para typed
+v4 bhavadipa 1811: auto crop was Bhavadipika (p710 top, 18.18.2, crop may be partial; recrop for Bhavadipika); real Bhavadipa p710 bottom 'तथासतीति' + p711 top typed under 1811
+v4 bhavadipa 1889 (p733): crop continued into Ratnakosha and 'गीताक्षरार्थस्तु'; only first para typed
+v4 bhavadipa 1951 duplicates 1950 (same crop p748); 1950 typed
+v2 vakyarthapradipa 494 (p225): crop continued into Ratnakosha; only Vakyarthapradipa paragraphs typed
+v2 vakyarthapradipa 513 (p231): crop continued into Ratnakosha and its continuation; only first para typed
+v2 vakyarthapradipa 1038: p451 continuation is Ratnakosha; typed p450 only
+v3 vakyarthapradipa 1374 (p464): crop ran into Ratnakosha; only first para typed
+v3 vakyarthapradipa 1783 (p608): crop ran into Ratnakosha and गीताक्षरार्थस्तु; only first para typed
+v4 vakyarthapradipa 3 (p2): title page, not commentary; skipped
+v2 103: crop stopped at p72; Ratnakosha continues over p73 and top of p74 (before Bhavadipika); typed whole from page images
+v2 150 (p91-92): crop ran into Bhavadipika on p91-92; only Ratnakosha typed
+v2 787: crop caught Bhavabodha at top of p362; Ratnakosha starts lower on p362 and runs over p363, p364 and the top of p365. Typed whole from the page images.
+v2 899 (p402): the crop ran into the next Bhashya passage; only Ratnakosha was typed.
+v2 978: the crop stopped mid-sentence on p434; the rest of Ratnakosha and its गीताक्षरार्थ paragraph on p434 were typed from the page image.
+v2 1152: the crop stopped at p511 line 816 before the गीताक्षरार्थ paragraphs on p511; these were typed from the page image.
+v2 1251 (p543): the crop ran into Bhavadipika; only Ratnakosha (to the end of its गीताक्षरार्थ) was typed.
+v2 1272: the crop stopped at the end of p551; Ratnakosha continues over p552 and the top of p553 (to its गीताक्षरार्थ). Typed from the page images.
+v2 1328: the crop stopped at p571 line 993; Ratnakosha continues to the end of p571 and over p572 (with its गीताक्षरार्थ for 3.38-39). Typed from the page images. 3.38 has no गीताक्षरार्थ of its own after block 1303; it is printed here together with 3.39.
+v1 Ratnakosha ch 1 (pp 184-198): the block finder grouped several verse pieces under one crop. Pieces typed from the page images in order; extra pieces given spare block numbers with anchor intro.14.0 (e.g. 171 for verse 11, which has no heading in print).
+v1 282: the block finder stopped at the end of p209; Ratnakosha goes on over pp 210-211 (two opening verses of the gitaksharartha and the aksharartha of 2.11-12) up to the Bhavadipika label. Typed into block 282.
+block 554 (2.19): crop stopped at p357 y633; typed on from the page image through the गीताक्षरार्थः paragraph to the भावदीपिका heading.
+block 751 (2.24): the crop (p443 y391-606) held Bhavadipa text (already in Bhavadipa). Typed the real Ratnakosha piece from the page images: p443 below its heading, p444 whole, p445 to the भावदीपिका heading.
+blocks 816-833 (2.31-2.38): the block finder gave 822/824/826 one crop (p472) and 828/830 one crop (p473), and anchored all to 2.29-30. Each verse has its own Ratnakosha piece in print; typed one per verse from the page images and anchored to the verse itself (2.31.v ... 2.38.v). 833 is the closing line after the Bhavadipa note.
+block 854 (2.39): crop stopped at p483 y619; typed on from the page image through the गीताक्षरार्थः of 2.39-40 to the भावप्रकाशः heading.
+block 915 (2.45): the crop (p503 y638-807) held Bhavadipa's piece. Typed the real Ratnakosha piece from the page images: p503 below the भावरत्नकोशः heading (printed 'भावरत्ननकोशः') and p504 to the भावदीपिका heading.
+block 940 (2.46, pp 513-514): a Ratnakosha piece the block finder had missed (its heading is printed 'भांवरत्नकोशः'). Typed from the page images; spare block number 940, anchor 2.46.0.
+v3 block 22 (4.1): crop list ends p24; anchor listed p25 too but p25 is Bhavadipika. p23: 'मृधे', 'गीता भगवतोदिता । स्वयम् ।' as printed. v3 26/28 (4.2, 4.3): one crop held both verse pieces; split and anchored to the verses (4.2.v, 4.3.v).
+v3 block 99 (4.9): crop ran on into Bhavadipika (p53 lower, p54); Ratnakosha ends p53 at ॥ ९ ॥. p52: 'सार्वज्ञाभावे', 'सार्वज्ञस्य' as printed.
+v3 block 257: crop on p111 ran into verse 4.21 text and bhashya; Ratnakosha piece ends at ॥२०॥.
+v3 blocks 342 and 348: crops on p135 ran into verse text 4.27 and 4.28; pieces end at ॥२६॥ and ॥२७॥.
+v3 block 379: p144 crop part is verse 4.32 text and bhashya, not Ratnakosha.
+v3 pp155-157 (4.36-4.41): Ratnakosha is printed under each verse. Crop list shared one box between pairs (426/428 on p155, 435/439 on p156, 441/443 on p157); split by heading. 428 -> 4.37.v, 439 -> 4.39.v, 441 -> 4.40.v, 443 -> 4.41.v; 426 and 435 stay on the 4.36 bhashya.
+v3 block 620 (p208): Ratnakosha on verse 5.15, which has no bhashya; anchored 5.15.v. Crop ran into verse 5.16 and bhashya.
+v3 block 748: Ratnakosha on verse 5.27 (opens 'गीताश्लोकार्थस्तु'); anchored to 5.27-28 bhashya passage.
+v3 block 867: p295 crop held Ratnakosha's last paragraph and then Bhavadipika; only Ratnakosha typed.
+v3 pp331-334: 935 is on verse 6.11 (no bhashya) -> 6.11.v; 946 on 6.13 -> 6.13.v; 948 on 6.14 -> 6.14.v (crop list had them on 6.10/6.12).
+v3 block 1007 (p344): Ratnakosha on verse 6.22 (no bhashya) -> 6.22.v.
+v3 block 1047 (p353): Ratnakosha on verse 6.27 (no bhashya) -> 6.27.v.
+v3 p365: Ratnakosha piece on 6.33 had no crop; typed from the page as block 1096 (6.33.0).
+v3 block 1101 (p366): Ratnakosha on verse 6.34, printed before verse 6.35 and the joint 6.34-35 bhashya; anchored 6.34-35.0.
+v3 pp370-371: seven Ratnakosha pieces on verses 6.37-6.43, crop list had one box per page; split by heading: 1125 6.37.0, 1127 6.38.v, 1128 6.39.v, 1130 6.40.v (pp370-371), 1132 6.41.v, 1133 6.42.v, 1135 6.43.v.
+v3 block 1157 (p381): Ratnakosha on verse 6.46, printed before verse 6.47 and the joint 6.46-47 bhashya; anchored 6.46-47.0.

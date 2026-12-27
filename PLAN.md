@@ -10,6 +10,60 @@ outside interpretation, no comparison with other traditions. Kannada script is
 a change of script only. Kannada meanings are machine-made and are labelled as
 such wherever they appear.
 
+## Status and how to resume (kept current; read this first)
+
+Last updated: 2026-12-27, after commit "Ratnakosha vol 3: rest of chapter 6".
+Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
+
+### Done and live
+| Layer | Kannada script | Kannada meaning (machine-made, labelled ಯಂತ್ರ ಅನುವಾದ) |
+|---|---|---|
+| Madhva's Bhashya | all 18 chapters (690 passages) | all 18 chapters |
+| Prameyadipika (Jayatirtha) | all 18 chapters (702 pieces) | all 702 |
+| Bhavapradipika (Padmanabhatirtha) | all 18 chapters (626 pieces) | all 626 |
+| Bhavaprakashika (Naraharitirtha) | chapter 1 to 8.4, all this edition has (399) | all 399 |
+| Bhavabodha (Raghuttamatirtha, sub-commentary) | all 18 chapters (vol 1: 75, vol 2: 102, vol 3: 107, vol 4: 150) | not started on the page; vol 1 meanings 39 of 75 drafted in `data/vol1/bhavabodha_meanings_kn.json`, not built |
+| Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
+| Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
+| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 6 (vol 1: 169, vol 2: 149, vol 3 so far: 149) | not started |
+
+### Where the Ratnakosha typing stopped
+- Volume 3 (chapters 4 to 8) is typed through the end of chapter 6: last block 1167 (6.46-47, PDF pp 383-385, with the chapter 6 colophon).
+- Next block: 1177 (7.1, PDF pp 390-393), then on through chapters 7 and 8 in the order of `tools/subcomm/lists/v3_ratnakosha_cf.txt` (240 crop blocks in all for vol 3).
+- Then volume 4 (chapters 9 to 18): 436 blocks in `tools/subcomm/lists/v4_ratnakosha_cf.txt`.
+
+### What is left, in order
+1. Ratnakosha vol 3: chapters 7 and 8 (blocks 1177 onward).
+2. Ratnakosha vol 4: chapters 9 to 18.
+3. Bhavadipika (Srinivasa, श्री.टि.) in Kannada script. Pieces found printed under other labels are held in `tools/subcomm/lists/v*_bhavadipika_hold.txt`.
+4. Bhavaprakasha (कृ.टि.) in Kannada script.
+5. Labelled Kannada meanings for the six sub-commentaries (Bhavabodha vol 1 first; 39 of 75 drafted).
+6. Index note in `index.html` updated after each commentary is finished.
+
+### Rules for the work (from the user)
+- Kannada script is a change of script only. No English words in Kannada text.
+- Meanings are machine-made and labelled ಯಂತ್ರ ಅನುವಾದ.
+- Only the sources the user shares; no outside knowledge, no AI interpretation of the texts, no comparison with other mathas. The book's own discussion of other schools is typed as printed.
+- Keep printed text as printed, printed errors and the "?" and ".." marks included; note doubtful readings in the CHECK files. Missing scan pages are marked as gaps.
+- Push is automatic for this work. The page does not go in the Bhagavadgita repo.
+
+### Scan gaps
+- Vol 2: PDF 77-78 repeat book pp 58-59 (skipped); book pp 228-229 missing (end of 2.71 commentaries, start of the 2.72 bhashya).
+- Vol 3: PDF 377-378 repeat PDF 375-376 (skipped); book pp 582-583 missing (8.10 commentaries).
+- Vol 4: book pp 14-15 missing (9.2 commentaries; the bhashya is whole).
+
+### How a fresh session resumes the Ratnakosha (or another sub-commentary)
+- Sources: the 4 PDFs in the user's Drive folder "bhagavadgita" (vols 2 to 4 in 2 parts each, split by `tools/colab_split_pdfs.py`).
+- Page images: render each PDF page to `pgV/pNNN.png` (vol 3 pages are 1065x1442). OCR text (for finding labels only, never for typing) is backed up as `/mnt/project-files/geeta-bhashya/ocr/ocr_volV.tgz`.
+- Crop list: `tools/subcomm/lists/vV_ratnakosha_cf.txt`, columns `block page crop-path top bottom`. Crops are re-made from the page images with `tools/subcomm/mkcrops3.py`, `filt.py` and `recrop.py` (see `run3.sh`); the crop is only a guide.
+- Anchors: `tools/subcomm/lists/vV_ratnakosha_anchor.txt` (the anchor is the second-to-last field: the bhashya passage the piece hangs under).
+- Typing: read the crop and the page image, type the piece in Devanagari, and add it with `python3 tools/subcomm/add.py V ratnakosha < lines`, where each line is `block|pages|text` (literal `\n` between paragraphs and verse lines). Force an anchor with `=ANCHOR:block|pages|text`; `REF.v` (for example `6.27.v`) puts a piece on a verse that has no bhashya of its own. add.py expects to run in a work folder holding `sb/vV_ratnakosha_anchor.txt` and appends to `sb/vV_ratnakosha.tsv`.
+- What a piece is: in vols 3 and 4 a piece starts after the label "भावरत्नकोशः (सु.टि.)–" (the label is not typed) and ends at the next commentary label, the next bhashya, or the next verse text. The "गीताक्षरार्थस्तु" / "अक्षरार्थस्तु" paragraphs belong to the Ratnakosha and are typed. Crops often run past the end of a piece or start a page late, so check the page image and the OCR of the next page.
+- Build: `sort -t$'\t' -k1,1n vV_ratnakosha.tsv > data/volV/ratnakosha_dev.tsv`, then `python3 tools/build_comm.py V ratnakosha data/volV/ratnakosha_dev.tsv OFFSET` and `python3 tools/build_site.py <path to the Bhagavadgita repo clone>`. Offsets: vol 1 `53`; vol 2 `1-76:17,77-246:19,247-:17`; vol 3 `1-376:17,377-600:19,601-:17`; vol 4 `1-41:28,42-:26`.
+- Check: every page whose OCR has a heading matching `^भा\S{0,6}को\S{0,3}\s*\(\s*सु` must have that many typed pieces.
+- Typed text so far for vol 3 is also in `tools/subcomm/lists/v3_ratnakosha.tsv`; readings in `data/volV/RATNAKOSHA_CHECK.md`; pieces moved or split in `tools/subcomm/lists/REASSIGN.txt`.
+- Backups of the working folder: `/mnt/project-files/geeta-bhashya/` (sb/ holds the typed tsv files, check files and scripts; pd/ the Prameyadipika tools; scan_gaps.tsv).
+
 ## The sources
 
 The four PDFs in the Drive folder "Bhagavadgita" are one edition in four parts:
@@ -80,7 +134,7 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 Order: volume 1 (introduction, chapter 1, chapter 2.1 to 2.48), then volumes 2, 3
 and 4 as soon as their split copies are available.
 
-### Phase 2: The commentaries (Prameyadipika, Bhavapradipika and Bhavaprakashika done: Kannada script and labelled Kannada meanings; the six sub-commentaries next)
+### Phase 2: The commentaries (Prameyadipika, Bhavapradipika and Bhavaprakashika done with meanings; Bhavabodha, Bhavadipa, Vakyarthapradipa in script; Ratnakosha in script to the end of chapter 6)
 Same steps (segment, verify, Kannada script, Kannada meaning) for the commentary
 layers, in this order:
 1. प्रमेयदीपिका (Jayatirtha)
@@ -165,3 +219,4 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
 - Dec 27: Bhavaprakashika (Sri Naraharitirtha) typed from the page images and in Kannada script: volume 1 (introduction to 2.48) 92 pieces, volume 2 (2.49 to 3.43) 139, volume 3 (4.1 to 8.4) 168, 399 in all. Volume 4 has none. In this edition the Bhavaprakashika stops at 8.4: its last piece ends with "......" and a colophon whose chapter name is left as dots (PDF p559, book p540). Left out: vol 2 block 109 (sub-commentary text on the repeated PDF pages 77-78); vol 3 p621 "प्रमेयदीपिका (न.टी.)" is a misprinted Prameyadipika label (this edition often prints (न.टी.) after Prameyadipika). Vol 3 block 1510 (7.27) is printed under the Bhavaprakashika label but reads like a sub-commentary gloss; kept as printed.
 - Dec 27: Checked every commentary page label in the OCR against the typed pieces. The block finder had skipped 16 pieces, now added from the page images: Bhavaprakashika 2.50, 2.64, 3.17, 3.30, 3.42, 4.15, 5.17, 6.6, 7.27 (second piece), 8.4 (last piece); Prameyadipika 5.24 (third piece) and 10.0, both with Kannada meanings; Bhavapradipika 11.37-41, 12.1 (two pieces), 12.12, 12.20, 13.26-28, 15.3, 15.7-8. No label page is now left without its piece.
 - Dec 27: Kannada meanings (machine-made, labelled ಯಂತ್ರ ಅನುವಾದ) done for the Bhavapradipika (all 18 chapters, 626 pieces) and the Bhavaprakashika (chapter 1 to 8.4, 399 pieces). Page footer and introduction note updated. Next: the six sub-commentaries on the Prameyadipika, Kannada script first, then meanings.
+- Dec 27: Bhavabodha, Bhavadipa and Vakyarthapradipa in Kannada script for all 18 chapters. Bhavaratnakosha in Kannada script from the introduction to the end of chapter 6 (467 pieces). Status section added at the top of this plan so a new session can resume from the repository.
