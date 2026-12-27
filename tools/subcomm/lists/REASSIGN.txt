@@ -411,3 +411,6 @@ v3 bhavadipika 1356 (p458); printed "तादात्यं" kept
 v3 bhavadipika 1365 (p462)
 v3 bhavadipika 1376 (p465) includes unlabelled ननु एषा paragraph; printed "इत्येनेन" kept
 v3 bhavadipika 1386 (pp468-469) includes unlabelled निराकाङ्क्षत्वादिति paragraph; printed "तन्न युक्तम्", "पुगन्तलधूपधस्य", "यदुपर्ययं", "किङिति" (typed क्ङिति) kept as read
+v3 bhavadipika 1400 (p475); printed "प्रणमेम्", "पूज्यत्वासंभावात्" kept
+v3 bhavadipika 1411 (pp478-479) includes unlabelled मूढत्वे, ननु तमोयोग्या (with quoted lines), ननु तर्हि paragraphs; printed "इत्येनेनोक्तं", "तमोयाग्यानां", "हेतुहेतेमद्भावो" kept
+v3 bhavadipika 1421 (pp484-485) includes quoted verse, अत्र भगवदप्रपत्तिकर्तारो and एते धर्मा paragraphs; printed "सति पदद्वयम्" kept
