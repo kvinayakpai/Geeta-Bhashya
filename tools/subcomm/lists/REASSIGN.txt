@@ -136,3 +136,6 @@ New id 610 -> 11.16.4 (p238; the block finder missed it; the heading has no dash
 1062 includes 13.14 गीताक्षरार्थ (ed 13.15); 1065-1067 → 13.15.v to 13.17.v (ed 16-18)
 1072 includes 13.18 गीताक्षरार्थ (ed 13.19)
 p423 अमानित्वादिनोक्तं: print smudged (अ:गानित्वादि), read as अमानित्वादि
+1087 includes 13.19 गीताक्षरार्थ (ed 13.20); 1090 → 13.20-21.0 (ed 13.21, gloss before the joint bhashya)
+p429 अपक्षयेति kept as printed (p430 विकारापक्षयेति)
+1096 includes 13.21 गीताक्षरार्थ (ed 13.22)
