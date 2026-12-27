@@ -131,3 +131,8 @@ New id 610 -> 11.16.4 (p238; the block finder missed it; the heading has no dash
 1011 includes the 13.4 गीताक्षरार्थ (edition 13.5); 1013 (edition 13.6) -> 13.5.v; 1017 includes the 13.6 गीताक्षरार्थ (edition 13.7)
 1025 includes the 13.7-8 गीताक्षरार्थ (edition 13.8-9); 1031 includes the 13.9-10 गीताक्षरार्थ (edition 13.10-11)
 1036 includes the 13.11 गीताक्षरार्थ (edition 13.12, p411)
+1045 pp413-414 only
+1053 includes the 13.12 गीताक्षरार्थ (ed 13.13, p417); 1056 → 13.13.v (ed 13.14, no bhashya)
+1062 includes 13.14 गीताक्षरार्थ (ed 13.15); 1065-1067 → 13.15.v to 13.17.v (ed 16-18)
+1072 includes 13.18 गीताक्षरार्थ (ed 13.19)
+p423 अमानित्वादिनोक्तं: print smudged (अ:गानित्वादि), read as अमानित्वादि
