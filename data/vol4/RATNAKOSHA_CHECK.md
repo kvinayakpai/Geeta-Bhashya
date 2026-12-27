@@ -49,3 +49,5 @@ p262 विवक्षित कालः printed, kept
 p270 इदीनां printed, kept
 p275 श्रुतौ प्राणशब्दो printed, kept
 p280 दक्ष,कश्यपादिः and कृत्वसुचोच्यते printed, kept
+p282 धातो मन्प्रत्ययः, p283 ड्मन् printed, kept
+p292 केषाञ्चिद्दुखेन, गीताक्षरार्थस्तुतर्हि printed, kept
