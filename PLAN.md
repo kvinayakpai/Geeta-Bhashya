@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-27 18:18 UTC, after commit "Ratnakosha vol 3: rest of chapter 7 (7.29-30) with colophon, and the 8.1 piece, in Kannada script".
+Last updated: 2026-12-27 18:20 UTC, after commit "Ratnakosha vol 3: chapter 8, verses 1 to 3, in Kannada script".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -25,11 +25,11 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavabodha (Raghuttamatirtha, sub-commentary) | all 18 chapters (vol 1: 75, vol 2: 102, vol 3: 107, vol 4: 150) | not started on the page; vol 1 meanings 39 of 75 drafted in `data/vol1/bhavabodha_meanings_kn.json`, not built |
 | Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
 | Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
-| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 7 (vol 1: 169, vol 2: 149, vol 3 so far: 199) | not started |
+| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 7 (vol 1: 169, vol 2: 149, vol 3 so far: 206) | not started |
 
 ### Where the Ratnakosha typing stopped
-- Volume 3 (chapters 4 to 8) is typed through the end of chapter 7 (last block 1554, PDF p 525, with the chapter 7 colophon) and the unlabelled 8.1 piece (block 1559, pp 526-527).
-- Next block: 1565 (8.1-2, PDF p 528), then on through chapter 8 in the order of `tools/subcomm/lists/v3_ratnakosha_cf.txt` (240 crop blocks in all for vol 3). Remember the 8.10 scan gap (book pp 582-583).
+- Volume 3 (chapters 4 to 8) is typed through 8.3: last block 1602 (PDF pp 541-542).
+- Next block: 1612 (8.4, PDF pp 544-545), then on through chapter 8 in the order of `tools/subcomm/lists/v3_ratnakosha_cf.txt` (240 crop blocks in all for vol 3). Remember the 8.10 scan gap (book pp 582-583).
 - Then volume 4 (chapters 9 to 18): 436 blocks in `tools/subcomm/lists/v4_ratnakosha_cf.txt`.
 
 ### What is left, in order

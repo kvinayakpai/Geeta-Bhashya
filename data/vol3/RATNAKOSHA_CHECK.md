@@ -80,3 +80,5 @@ p496 वहुत्वादिति printed, kept; p497 निरायास
 p502 बुहमानविरुद्धत्वात् printed (for बहुमान), kept; p503 तद्भक्त्यो printed, kept CHECK
 p508 मायाया सा मम यथा बन्धिका printed, kept
 p526 परोक्ष्येण, सधियज्ञं printed, kept
+p533 कृतामादेशम्, मन्यतेऽत्मनः, जीवात्युपकारि printed, kept
+p537 उपचयोभिसंहित printed, kept; p538 परुषः printed, kept
