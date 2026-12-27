@@ -443,3 +443,5 @@ v3 bhavadipika 1689 (p578)
 v3 bhavadipika 1699 (pp583-586) includes five unlabelled paragraphs (अत्र लटः, नन्विदं, ननु लक्षणे, ननु क्रियायाः, अस्येति); printed "लट;", "अधीयनो", "व्याख्याततत्वेन", "प्रथमासमानधिकरणे", "अपवादवलेन" kept
 v3 bhavadipika 1707 (p589)
 v3 bhavadipika 1714 (p591)
+v3 bhavadipika 1723 (pp593-594); printed "कुपन्निति" and "कुषन्प्रत्यये" kept
+v3 bhavadipika 1730 (p595)
