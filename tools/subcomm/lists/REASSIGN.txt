@@ -87,3 +87,5 @@ p619 and p620: the same गीताक्षरार्थ on 8.19 is printed 
 18 -> 9.2.0 (piece on verse 9.2, after the राजविद्या bhashya)
 39 -> 9.3.v (verse 9.3 has no bhashya)
 191 -> 9.14.v (gita aksharartha on 9.14, which has no bhashya)
+207 -> 9.17.v (gita aksharartha on 9.17, which has no bhashya); pages 102 only
+231 -> 9.20-21.0 (gita aksharartha on 9.20, printed before the joint 20-21 bhashya); pages 108 only

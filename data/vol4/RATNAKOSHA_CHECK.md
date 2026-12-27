@@ -16,3 +16,5 @@ p82 कलेबरम्, प्रधानपरयो printed, kept; p83 त
 p88 सम्भवनाविषय printed (heading), kept
 p91 तेभ्योन्येषां printed, kept
 p94 लोकानुकूलत्व अननुकूलत्व printed, kept; p95 अधीशो तुरीयशिवे printed, kept
+p101 अग्निष्टोम,अत्यग्निष्टोम spacing, टीकातोऽभिदिष्टः printed, kept
+p106 ममुक्षुभिरिति, इत्यैकपद्येन printed, kept; p107 तस्येशनियम्यत्वम् printed, kept
