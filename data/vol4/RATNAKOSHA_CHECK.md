@@ -22,3 +22,5 @@ p112 गीताक्षराप्थस्तु, शरीरेन्द�
 p126 सुदुराचरः, ।अनन्तरोक्तविरोध printed, kept; p128 सिद्ध्य उक्तम्, पौराणिकं printed, kept; p132 स्यु भवेयुः printed, kept
 p137 ध्यानशब्दितोपसनाकर्म printed, kept; p140 न्यायदीपिकात printed, kept; p143 अथा को वेद printed, kept
 p147 तत्वोद्योतटीका printed, kept; p149 दुष्कीर्तिः checked against the page
+p152 मेरुसावर्णि. देवसावर्णि. (full stops) and वेदसावर्णीन्द्र printed, kept
+p157 दृष्टहानअदृष्टकल्पन, परिज्यत्य printed, kept; p157 क्व (ligature) checked against the page; p158 सम्भवद्विशेषणकानाम् ok

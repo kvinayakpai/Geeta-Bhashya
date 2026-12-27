@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-27 18:43 UTC, after commit "Ratnakosha vol 4: chapter 10, verses 1 to 5, in Kannada script".
+Last updated: 2026-12-27 18:45 UTC, after commit "Ratnakosha vol 4: chapter 10, verse 6, in Kannada script".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -25,12 +25,12 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavabodha (Raghuttamatirtha, sub-commentary) | all 18 chapters (vol 1: 75, vol 2: 102, vol 3: 107, vol 4: 150) | not started on the page; vol 1 meanings 39 of 75 drafted in `data/vol1/bhavabodha_meanings_kn.json`, not built |
 | Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
 | Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
-| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 9 (vol 1: 169, vol 2: 149, vol 3: 241, vol 4 so far: 54) | not started |
+| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 9 (vol 1: 169, vol 2: 149, vol 3: 241, vol 4 so far: 56) | not started |
 
 ### Where the Ratnakosha typing stopped
 - Volume 3 (chapters 4 to 8) is complete, through the end of chapter 8 (last block 1880, PDF p 637, with the chapter 8 colophon).
-- Next block: 377 (10.6, PDF pp 150-153), then 386 and on through chapters 10 to 18 in the order of `tools/subcomm/lists/v4_ratnakosha_cf.txt`.
-- Volume 4 (chapters 9 to 18) is typed through 10.5: last block 371 (PDF p 149). Chapter 9 is complete, with the chapter 9 colophon (block 324).
+- Next block: 393 (10.6, PDF p 161), then 400, 403, 408 and on through chapters 10 to 18 in the order of `tools/subcomm/lists/v4_ratnakosha_cf.txt`.
+- Volume 4 (chapters 9 to 18) is typed through 10.6 (part): last block 386 (PDF pp 155-159). Chapter 9 is complete, with the chapter 9 colophon (block 324).
 
 ### What is left, in order
 1. Ratnakosha vol 3: done (chapters 4 to 8; the 8.10 scan gap is marked).
