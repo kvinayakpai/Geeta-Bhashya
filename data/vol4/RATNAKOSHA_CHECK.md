@@ -18,3 +18,4 @@ p91 तेभ्योन्येषां printed, kept
 p94 लोकानुकूलत्व अननुकूलत्व printed, kept; p95 अधीशो तुरीयशिवे printed, kept
 p101 अग्निष्टोम,अत्यग्निष्टोम spacing, टीकातोऽभिदिष्टः printed, kept
 p106 ममुक्षुभिरिति, इत्यैकपद्येन printed, kept; p107 तस्येशनियम्यत्वम् printed, kept
+p112 गीताक्षराप्थस्तु, शरीरेन्द्रिय मनोभिर्वा printed, kept; p115 गीताक्षराप्थस्तु printed, kept; p117 तुष्टे भवामि and इति द्धि printed, kept
