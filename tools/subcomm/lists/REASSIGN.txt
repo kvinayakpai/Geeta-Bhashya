@@ -418,3 +418,5 @@ v3 bhavadipika 1435 (pp490-491) includes unlabelled न सिद्ध्यत
 v3 bhavadipika 1446 (p494)
 v3 bhavadipika 1453 (p495); printed "स्वाभाव" kept
 v3 bhavadipika 1462 (pp497-498)
+v3 bhavadipika 1473 is p500 only; printed "प्रतीग्रहणेन", "शङ्क ापरिहार" kept
+v3 bhavadipika 1481 (p503); printed "अनन्तपलस्य", "अनेनाच्यमानत्वात्" kept
