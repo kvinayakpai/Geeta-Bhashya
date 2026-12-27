@@ -324,3 +324,4 @@ v2 bhavadipika 1064 (pp459-460) includes the unlabelled अन्यथेति
 v2 bhavadipika 1074 (pp464-465): printed सति शेषः (for इति शेषः) and आकाररूपवृद्धौ as printed kept
 v2 bhavadipika 1084 (pp468-469) includes the unlabelled ननु कर्मादिकृतौ and नन्वसम्प्रज्ञात paragraphs; printed प्रयोजान, समव्यवफल, असत्यानि (verse) and the missing closing quote kept
 v2 bhavadipika 1094 (pp473-474) includes the unlabelled उक्तविरोधादेवेति paragraph; printed प्रोजनहेतुत्वाभाव kept
+v2 bhavadipika 1102 (pp480-482) includes the unlabelled मुक्तावानन्दह्रास, प्राप्तहानिः and यद्वा paragraphs to the end of 3.18; printed साधाण्यात्, अभूत्रैव, देवानमेव, the dotted lines and the unopened quote kept
