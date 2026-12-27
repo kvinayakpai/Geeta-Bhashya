@@ -82,3 +82,4 @@ p508 मायाया सा मम यथा बन्धिका printed, k
 p526 परोक्ष्येण, सधियज्ञं printed, kept
 p533 कृतामादेशम्, मन्यतेऽत्मनः, जीवात्युपकारि printed, kept
 p537 उपचयोभिसंहित printed, kept; p538 परुषः printed, kept
+p552 अहीशे के printed (line-end; अहीशे / ऽहीशे?), kept CHECK
