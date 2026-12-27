@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-27 20:46 UTC, after commit "Ratnakosha vol 4: chapter 18, verses 18 to 48, in Kannada script".
+Last updated: 2026-12-27 20:49 UTC, after commit "Ratnakosha vol 4: chapter 18 complete; Bhavaratnakosha done for all 18 chapters".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -25,16 +25,16 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavabodha (Raghuttamatirtha, sub-commentary) | all 18 chapters (vol 1: 75, vol 2: 102, vol 3: 107, vol 4: 150) | not started on the page; vol 1 meanings 39 of 75 drafted in `data/vol1/bhavabodha_meanings_kn.json`, not built |
 | Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
 | Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
-| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 17 (vol 1: 169, vol 2: 149, vol 3: 241, vol 4 so far: 410) | not started |
+| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | complete: introduction to end of chapter 18 (vol 1: 169, vol 2: 149, vol 3: 241, vol 4: 442) | not started |
 
 ### Where the Ratnakosha typing stopped
 - Volume 3 (chapters 4 to 8) is complete, through the end of chapter 8 (last block 1880, PDF p 637, with the chapter 8 colophon).
-- Next block: 1883 (18.49, PDF pp 731-732), then 1890 (18.50) … through chapter 18
-- Volume 4 (chapters 9 to 18) is typed through 18.48: last block 1878 (PDF p731). Chapters 9 to 17 are complete.
+- Next block: none; the Ratnakosha is finished. Next work: Bhavadipika (श्री.टि.) script.
+- Volume 4 (chapters 9 to 18) is typed through the end of chapter 18: last block 1952 (PDF p749, closing verses and colophon). Chapters 9 to 18 are complete; the Ratnakosha is finished.
 
 ### What is left, in order
 1. Ratnakosha vol 3: done (chapters 4 to 8; the 8.10 scan gap is marked).
-2. Ratnakosha vol 4: chapters 9 to 18.
+2. Ratnakosha vol 4: done (chapters 9 to 18; the 9.2 scan gap is marked).
 3. Bhavadipika (Srinivasa, श्री.टि.) in Kannada script. Pieces found printed under other labels are held in `tools/subcomm/lists/v*_bhavadipika_hold.txt`.
 4. Bhavaprakasha (कृ.टि.) in Kannada script.
 5. Labelled Kannada meanings for the six sub-commentaries (Bhavabodha vol 1 first; 39 of 75 drafted).
@@ -134,7 +134,7 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 Order: volume 1 (introduction, chapter 1, chapter 2.1 to 2.48), then volumes 2, 3
 and 4 as soon as their split copies are available.
 
-### Phase 2: The commentaries (Prameyadipika, Bhavapradipika and Bhavaprakashika done with meanings; Bhavabodha, Bhavadipa, Vakyarthapradipa in script; Ratnakosha in script to the end of chapter 6)
+### Phase 2: The commentaries (Prameyadipika, Bhavapradipika and Bhavaprakashika done with meanings; Bhavabodha, Bhavadipa, Vakyarthapradipa in script; Ratnakosha in script, complete)
 Same steps (segment, verify, Kannada script, Kannada meaning) for the commentary
 layers, in this order:
 1. प्रमेयदीपिका (Jayatirtha)
@@ -220,3 +220,4 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
 - Dec 27: Checked every commentary page label in the OCR against the typed pieces. The block finder had skipped 16 pieces, now added from the page images: Bhavaprakashika 2.50, 2.64, 3.17, 3.30, 3.42, 4.15, 5.17, 6.6, 7.27 (second piece), 8.4 (last piece); Prameyadipika 5.24 (third piece) and 10.0, both with Kannada meanings; Bhavapradipika 11.37-41, 12.1 (two pieces), 12.12, 12.20, 13.26-28, 15.3, 15.7-8. No label page is now left without its piece.
 - Dec 27: Kannada meanings (machine-made, labelled ಯಂತ್ರ ಅನುವಾದ) done for the Bhavapradipika (all 18 chapters, 626 pieces) and the Bhavaprakashika (chapter 1 to 8.4, 399 pieces). Page footer and introduction note updated. Next: the six sub-commentaries on the Prameyadipika, Kannada script first, then meanings.
 - Dec 27: Bhavabodha, Bhavadipa and Vakyarthapradipa in Kannada script for all 18 chapters. Bhavaratnakosha in Kannada script from the introduction to the end of chapter 6 (467 pieces). Status section added at the top of this plan so a new session can resume from the repository.
+- Dec 27: Bhavaratnakosha in Kannada script complete for all 18 chapters (1001 pieces). Next: Bhavadipika script.

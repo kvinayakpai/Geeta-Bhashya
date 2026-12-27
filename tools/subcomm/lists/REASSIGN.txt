@@ -219,3 +219,10 @@ p713 काकातालीयतेति kept as printed
 1852 includes 18.28 गीताक्षरार्थ; 1854/1855 are 18.29/18.30 .v; 1859 includes 18.31 गीताक्षरार्थ; p725 last word of 18.30 read as सात्त्विकी (print blurred); p724 श्रावयितुः kept as printed
 1862-1870 are गीताक्षरार्थ for 18.32-40 (no bhashya), anchored .v
 1871-1878 are गीताक्षरार्थ for 18.41-48 (no bhashya), anchored .v; p731 संहजमिति kept as printed
+1883 includes 18.49 गीताक्षरार्थ (pp 731-732)
+1890 includes 18.50 गीताक्षरार्थ, opens with the printed quote mark missing (‘ absent, kept); 1892/1893 are 18.51/52 .v; 1894 (18.53 गीताक्षरार्थ, before joint bhashya) anchored 18.53-54.0; p733 सिद्धि (twice) kept as printed
+1901 is p736 only, includes 18.53-54 गीताक्षरार्थ; 1903 is a piece the block finder missed (18.55 गीताक्षरार्थ, p736), .v; 1905 includes the unlabelled 18.56 गीताक्षरार्थ paragraph; 1906-1908 are 18.57-59 .v; p736 मद्भक्ति/भक्ति, p737 तदानश्रयणेन, p738 विनङ्क्ष्यसि/षण्ड kept as printed
+1909/1917/1918 are 18.60/63/64 .v; 1910 (18.61 gloss before joint bhashya) stays 18.61-62.0; 1914 includes 18.62 गीताक्षरार्थ; p740 शममिति kept as printed
+1919, 1925-1929 are 18.65, 67-71 .v; 1924 includes 18.66 गीताक्षरार्थ; p743 त्वां त्वां (twice) kept as printed
+1930-1938 are 18.72-78 .v; 1942 on the closing bhashya verse, 18.78.0; p746 सम्यगेवावज्ञातः kept as printed
+1952 closing verses and colophon (p749); पीरव्राजक and भूरिगमीषागम kept as printed
