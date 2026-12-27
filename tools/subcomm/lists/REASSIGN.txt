@@ -111,3 +111,5 @@ New id 610 -> 11.16.4 (p238; the block finder missed it; the heading has no dash
 636 -> 11.18.v
 644 -> 11.20.v (the edition prints the 11.20 bhashya after verse 30); 647 -> 11.21.v; 648 -> 11.22.v; 649 -> 11.23.v; 650 -> 11.24.v; 651 -> 11.25.v; 652 -> 11.26.v; 655 -> 11.28.v (covers 28-30). The 11.27 गीताक्षरार्थ on p251 is labelled Bhavaprakasha, not typed here.
 678 -> 11.32-33.0 (गीताक्षरार्थ on 11.32, printed before the joint bhashya)
+698 includes the unlabelled 11.33 गीताक्षरार्थ (p268); 706 includes the unlabelled 11.35 गीताक्षरार्थ (p271)
+724 p278 only (includes 11.36 गीताक्षरार्थ); 727/728/729/730 -> 11.37.v/11.38.v/11.39.v/11.40.v

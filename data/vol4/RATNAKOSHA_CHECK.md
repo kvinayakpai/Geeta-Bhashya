@@ -46,3 +46,6 @@ p241 प्रमाणान्तरसिद्धनां printed, kept
 p244 सप्तदशारत्नीत्वविधिः printed, kept
 p250 दिशो न जान इति printed, kept
 p262 विवक्षित कालः printed, kept
+p270 इदीनां printed, kept
+p275 श्रुतौ प्राणशब्दो printed, kept
+p280 दक्ष,कश्यपादिः and कृत्वसुचोच्यते printed, kept
