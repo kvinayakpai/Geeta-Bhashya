@@ -16,3 +16,4 @@ Volume 4: `python3 tools/build_bhashya.py 4 data/vol4/bhashya_dev.tsv "1-41:28,4
 Prameyadipika, volume 1: `python3 tools/build_comm.py 1 prameyadipika data/vol1/prameyadipika_dev.tsv 53 data/vol1/prameyadipika_meanings_kn.json` (meanings keyed by block number), then rebuild the site.
 Prameyadipika, volume 2: `python3 tools/build_comm.py 2 prameyadipika data/vol2/prameyadipika_dev.tsv "1-76:17,77-246:19,247-:17" data/vol2/prameyadipika_meanings_kn.json`.
 Prameyadipika, volume 3: `python3 tools/build_comm.py 3 prameyadipika data/vol3/prameyadipika_dev.tsv "1-376:17,377-600:19,601-:17" data/vol3/prameyadipika_meanings_kn.json`.
+Prameyadipika, volume 4: `python3 tools/build_comm.py 4 prameyadipika data/vol4/prameyadipika_dev.tsv "1-41:28,42-:26" data/vol4/prameyadipika_meanings_kn.json`. An anchor ending in `.v` (15.12.v, 17.27.v) ties a piece to a verse that has no bhashya of its own.
