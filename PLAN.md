@@ -1,0 +1,122 @@
+# Geeta Bhashya: phased plan
+
+Goal: a new web page that shows each Bhagavad Gita shloka with its meaning, taken
+from the `kvinayakpai/Bhagavadgita` repository, and builds Sri Madhvacharya's
+Gita Bhashya and its commentaries around it, in Kannada script with Kannada meaning.
+
+Source rule for the whole project: work only from the sources Vinayak shared
+(the four volumes below and the Bhagavadgita repository). No outside text, no
+outside interpretation, no comparison with other traditions. Kannada script is
+a change of script only. Kannada meanings are machine-made and are labelled as
+such wherever they appear.
+
+## The sources
+
+The four PDFs in the Drive folder "Bhagavadgita" are one edition in four parts:
+*Gitabhashya of Sri Anandatirtha*, with the commentaries of Sri Padmanabhatirtha,
+Sri Naraharitirtha and Sri Jayatirtha and six sub-commentaries, published by the
+Vidyadhisha Post-Graduate Sanskrit Research Centre, Bengaluru (2014 to 2019).
+The text is Sanskrit in Devanagari. The PDFs are page scans with no text layer.
+
+| File | Covers | Size | Pages | Status |
+|---|---|---|---|---|
+| GEETA BHASHYA VOL-1 | Introduction (upodghata), chapter 1, chapter 2 verses 1 to 48 | 10.4 MB | 562 | Downloaded, OCR done |
+| GEETA BHASHYA VOL-2 | Rest of chapter 2, chapter 3 | 11.4 MB | ? | Over the 10 MB download limit |
+| GEETA BHASHYA VOL-3 | Chapters 4 to 8 | 12.4 MB | ? | Over the 10 MB download limit |
+| GEETA BHASHYA VOL-4 | Chapters 9 to 18 | 14.4 MB | ? | Over the 10 MB download limit |
+
+Volumes 2 to 4 need to be split in Drive into parts under 10 MB each (or uploaded
+in the chat) before they can be read here.
+
+### What is on each page
+
+Each verse unit in the book has the same layout, which the conversion follows:
+
+1. **Shloka** in bold, numbered `॥ n ॥`.
+2. **Bhashya**: Madhvacharya's own text, marked `भाष्यम्–`. Madhva does not
+   comment on every verse; some verses have no bhashya.
+3. **Commentaries**, each under its own heading:
+   - भावप्रदीपिका (Sri Padmanabhatirtha)
+   - भावप्रकाशिका (Sri Naraharitirtha)
+   - प्रमेयदीपिका (Sri Jayatirtha), the main commentary
+   - Six sub-commentaries on the Prameyadipika: भावबोधः (Sri Raghuttamatirtha),
+     भावदीपः (Sri Raghavendratirtha), वाक्यार्थप्रदीपः (Sri Pandurangi Keshavacharya),
+     भावरत्नकोशः (Sri Sumatindratirtha), भावदीपिका (Sri Srinivasatirtha),
+     भावप्रकाशः (Sri Umarji Krishnacharya)
+
+Volume 1 also holds Madhva's introduction to the Gita (upodghata) with the same
+commentaries, the editors' preface and English introduction, and a subject index.
+The editors' preface, introduction and index are not part of the conversion.
+
+## The base page data
+
+From `kvinayakpai/Bhagavadgita`, file `bannanje_kn.js`
+(`window.BANNANJE_VERSE_MEANINGS`): 701 entries keyed `chapter.verse`
+(for example `2.11`), each holding the shloka and Bannanje Govindacharya's Kannada
+meaning, proofread against the book. The new page reads the shloka and meaning
+from there unchanged and keys the bhashya to the same `chapter.verse` keys.
+
+## Phases
+
+### Phase 0: Sources (in progress)
+- Volume 1: downloaded, every page rendered and OCR'd (Sanskrit).
+- Volumes 2 to 4: waiting for split copies under 10 MB.
+
+### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (starts now, volume by volume)
+1. **Segment** each volume into units: introduction sections and, for each
+   verse, shloka, bhashya portions and each commentary, with book page and PDF
+   page for every piece.
+2. **Verify the Sanskrit** of the shlokas and the bhashya against the page
+   images, line by line. The OCR is only a first draft. The printed text is kept
+   as printed, including its punctuation.
+3. **Kannada script**: convert the verified Devanagari to Kannada script with
+   `tools/dev2kn.py` (a one-to-one change of letters, nothing else).
+4. **Kannada meaning**: a machine-made Kannada meaning of each bhashya portion,
+   saying what the Sanskrit says and nothing more, labelled
+   "ಯಂತ್ರ ಅನುವಾದ" (machine-made meaning). No English words inside Kannada text.
+5. **Push** each batch to this repository as it is finished.
+
+Order: volume 1 (introduction, chapter 1, chapter 2.1 to 2.48), then volumes 2, 3
+and 4 as soon as their split copies are available.
+
+### Phase 2: The commentaries
+Same steps (segment, verify, Kannada script, Kannada meaning) for the commentary
+layers, in this order:
+1. प्रमेयदीपिका (Jayatirtha)
+2. भावप्रदीपिका and भावप्रकाशिका
+3. The six sub-commentaries
+
+Kannada script for every layer comes before Kannada meanings, because script
+conversion is automatic once the Sanskrit is verified, while meanings are slow.
+
+### Phase 3: The web page
+- A new page in this repository, published with GitHub Pages, modelled on the
+  `viewer.html` layout of the Bhagavadgita repository.
+- For each verse: shloka and meaning from the Bhagavadgita repository, then
+  Madhva's bhashya (Kannada script, with the Kannada meaning under it), then
+  each commentary as a section that opens and closes.
+- Chapter and verse navigation, and a switch between Kannada script and the
+  original Devanagari.
+- Every machine-made meaning carries its label. Kannada pages hold no English
+  words; Devanagari pages hold no Kannada words.
+
+### Phase 4: Checks
+- Every verse key in the bhashya data matches a key in `bannanje_kn.js`.
+- No Latin letters inside Kannada or Devanagari text fields.
+- Every bhashya portion has its book page so it can be checked against the scan.
+- A list of uncertain readings for a native reader to look over.
+
+## Files
+
+| Path | What it holds |
+|---|---|
+| `PLAN.md` | This plan and its progress log |
+| `tools/dev2kn.py` | Devanagari to Kannada script converter |
+| `tools/segment.py` | Splits OCR'd pages into verse units and layers |
+| `data/volN/` | Per-volume verified text: Devanagari, Kannada script, Kannada meaning |
+| `index.html` | The web page (Phase 3) |
+
+## Progress log
+- 2026-12-27: Surveyed the repository (empty) and the four volumes. Volume 1
+  downloaded and OCR'd (562 pages). Volumes 2 to 4 are over the 10 MB download
+  limit. Plan written; Phase 1 started on volume 1.
