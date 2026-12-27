@@ -380,3 +380,5 @@ v3 bhavadipika 902 (pp318-320) includes unlabelled आद्ये, समीच
 v3 bhavadipika 911 (pp324-325); printed "गकारस्थाकारस्य" kept
 v3 bhavadipika 917 (pp327-328) includes unlabelled ननु गोमहिष्यो, ननु सुहृदादिषु and नन्वेतत् paragraphs; printed "इररापेक्षयोत्तमत्वम्", "इत्युत्यते" kept
 v3 bhavadipika 924 is p330 only
+v3 bhavadipika 972 is p338 only; printed "युजूधात्वर्थः" kept
+v3 bhavadipika 997 p342; printed "पश्ययन्नित्यन्वयस्य" kept
