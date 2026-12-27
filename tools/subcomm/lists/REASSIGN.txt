@@ -143,3 +143,7 @@ p429 अपक्षयेति kept as printed (p430 विकारापक�
 1154 includes the गीताक्षरार्थ for ed 13.23 and 13.24 (repo 13.22-23)
 1161 includes the गीताक्षरार्थ for ed 13.25-26 (repo 13.24-25)
 1168 covers pp 465-466; includes the गीताक्षरार्थ for ed 13.27-29 (repo 13.26-28)
+1176/1182/1188 include गीताक्षरार्थ for ed 13.30-32 (repo 13.29-31); 1191 → 13.32.v, 1192 → 13.33.v (ed 33-34)
+p468 सवत्र? no: p472 सवत्र kept as printed; p469 भष्यार्थस्य kept as printed
+1199 holds the 13.34 गीताक्षरार्थ (ed 13.35) and the ch13 colophon
+p475 ॥ ३८ ॥ and श्रमिदानन्द in colophon kept as printed
