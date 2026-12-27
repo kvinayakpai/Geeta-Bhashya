@@ -276,3 +276,5 @@ v2 bhavadipika 105: इत्यर्थ. । as printed; 116: लिंग, �
 v2 bhavadipika 126: अन्यथानुपपत्येति, unclosed quote after दृष्टदेहेषु as printed; 134: राजसूयादिसल as printed
 v2 bhavadipika 143: unbalanced quotes, नासतीति as printed
 v2 bhavadipika 165: दुःखाभावःसिद्धे, सक्तिस्तुर्थम्, ब्रह्माणि kept as printed
+v2 bhavadipika 191: कथनेनेर्थः, मत्वार्थीयेनि, सङ्कल्पत्यागादी-नाम् kept as printed
+v2 bhavadipika 201: स्वरूपोकारं, असकृदनुष्ठेयत्वश्चेति kept as printed; 211: शब्विकरणत्वात्, टेरेत्वे kept as printed
