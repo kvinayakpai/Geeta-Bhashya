@@ -364,3 +364,5 @@ v3 bhavadipika 582 p199, printed "भावादरनुभव" kept
 v3 bhavadipika 608 is p204 only
 v3 bhavadipika 617 is p207 only
 v3 bhavadipika 627 is pp210-211 (anchor listed 212), includes unlabelled ननु, quoted verses, वृत्तिज्ञानं, तथा, वस्तुतस्तु and अन्यथेति paragraphs; printed dotted ellipses kept; printed "इत्याशेनाह" kept
+v3 bhavadipika 694 is p229 only
+v3 bhavadipika 713 (pp237-238) includes unlabelled असम्भवित्वमिति and लक्ष्यमेवेति paragraphs
