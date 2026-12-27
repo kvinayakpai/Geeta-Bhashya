@@ -409,3 +409,5 @@ v3 bhavadipika 1338 (p453); printed "सर्वभूतस्थामात�
 v3 bhavadipika 1347 (p456); printed "निर्वृतानाम्", "ऐक्यपदेशस्य", "तथौ" kept
 v3 bhavadipika 1356 (p458); printed "तादात्यं" kept
 v3 bhavadipika 1365 (p462)
+v3 bhavadipika 1376 (p465) includes unlabelled ननु एषा paragraph; printed "इत्येनेन" kept
+v3 bhavadipika 1386 (pp468-469) includes unlabelled निराकाङ्क्षत्वादिति paragraph; printed "तन्न युक्तम्", "पुगन्तलधूपधस्य", "यदुपर्ययं", "किङिति" (typed क्ङिति) kept as read
