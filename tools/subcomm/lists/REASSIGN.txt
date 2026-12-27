@@ -429,3 +429,5 @@ v3 bhavadipika 1544 is p520 only; includes quoted verse and इति तृत�
 v3 bhavadipika 1550 (pp523-524) includes ch 7 closing verse and colophon
 v3 bhavadipika 1566 (pp528-529); ch 8 has no opening verse in this edition
 v3 bhavadipika 1584 (pp533-534)
+v3 bhavadipika 1594 (pp538-539) includes unlabelled प्रसक्तिरिति paragraph; printed "प्रतिपाद्यःवक्तव्यः", "स्वमी" kept
+v3 bhavadipika 1603 (p542); printed "मूतभावशब्द", "करशब्दभिप्रायः", "केवलात्मोपकाकत्वात्", "सृष्ट्यदिरूप" kept
