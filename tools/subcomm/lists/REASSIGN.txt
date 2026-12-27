@@ -93,3 +93,4 @@ p619 and p620: the same गीताक्षरार्थ on 8.19 is printed 
 260 pages set to 115 only
 273 pages set to 118 only (the p119 crop is the Bhavadipika)
 322 -> 9.32.v; 323 -> 9.33.v (p132 shared crop split); 324 -> 9.34.v with closing verse and the ch9 colophon; 329 -> 10.0.0 (ch10 intro bhashya; anchor finder gave 9.31.3)
+335 pages set to 137 only (the p138 crop is the Bhavadipika); 342 pages 139-140

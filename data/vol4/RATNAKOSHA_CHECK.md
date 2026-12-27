@@ -20,3 +20,5 @@ p101 अग्निष्टोम,अत्यग्निष्टोम spac
 p106 ममुक्षुभिरिति, इत्यैकपद्येन printed, kept; p107 तस्येशनियम्यत्वम् printed, kept
 p112 गीताक्षराप्थस्तु, शरीरेन्द्रिय मनोभिर्वा printed, kept; p115 गीताक्षराप्थस्तु printed, kept; p117 तुष्टे भवामि and इति द्धि printed, kept
 p126 सुदुराचरः, ।अनन्तरोक्तविरोध printed, kept; p128 सिद्ध्य उक्तम्, पौराणिकं printed, kept; p132 स्यु भवेयुः printed, kept
+p137 ध्यानशब्दितोपसनाकर्म printed, kept; p140 न्यायदीपिकात printed, kept; p143 अथा को वेद printed, kept
+p147 तत्वोद्योतटीका printed, kept; p149 दुष्कीर्तिः checked against the page
