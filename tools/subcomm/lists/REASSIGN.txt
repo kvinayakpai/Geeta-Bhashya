@@ -393,3 +393,5 @@ v3 bhavadipika 1168 (pp385-386) ch 6 end, includes unlabelled कृछ्रा
 v3 bhavadipika 1178 (pp393-394) ch 7 opening verse included
 v3 bhavadipika 1186 is p395 only; 1193 is p396 only; printed "संहितमिदं" kept
 v3 bhavadipika 1212 (pp405-406) includes unlabelled ननु जीवभूताम्, ननु गीतायाम्, quoted verse and इति तस्य paragraphs
+v3 bhavadipika 1222 (pp409-410) includes unlabelled ननु जगत्प्रकृती paragraph
+v3 bhavadipika 1230 is p413 only; it repeats lines of 1222 as printed (इदं त्विति, प्रकृतिद्वारक), kept; printed "इदीदं", "मदधीनप्रकृतेर्जत्कारणत्वात्" kept
