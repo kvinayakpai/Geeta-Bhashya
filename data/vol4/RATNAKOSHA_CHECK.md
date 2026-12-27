@@ -43,3 +43,4 @@ p225 गीताश्लोकद्वयार्थस्तु printed, ke
 p227 प्राह, यादव ॥’इति printed, kept; p228 अवगन्तव्य’ quote placement printed, kept
 p231 भगवद्रूपस्य. (full stop) printed, kept
 p241 प्रमाणान्तरसिद्धनां printed, kept
+p244 सप्तदशारत्नीत्वविधिः printed, kept
