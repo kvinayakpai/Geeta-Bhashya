@@ -100,3 +100,4 @@ New id 429: unlabelled गीताक्षरार्थ on 10.17 (p172), anc
 439 -> 10.19.v; 440 -> 10.20.v, pages 177 only (p177 shared crop split by page image)
 450 -> 10.22.v; 451 -> 10.23.v; 452 -> 10.24.v; new id 453 -> 10.25.v (p187, missed by the block finder)
 462 -> 10.27.v; 463 -> 10.28.v; 464 -> 10.29.v (pages 190 only); 465 -> 10.30.v
+475 -> 10.32.v; 476 -> 10.33.v (pages 194 only); 477 -> 10.34.v; 478 -> 10.35.v; 479 -> 10.36.v
