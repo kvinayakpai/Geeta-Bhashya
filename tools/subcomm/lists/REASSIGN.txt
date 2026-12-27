@@ -305,3 +305,5 @@ v2 bhavadipika 684 (pp321-324) includes the unlabelled grammar paragraphs throug
 v2 bhavadipika 694 (pp328-329) includes the unlabelled ननु तत्र तस्येव paragraph
 v2 bhavadipika 720 is p338 only
 v2 bhavadipika 729 is pp342-343 (p344 opens with the continuation after भावप्रकाशः); includes the unlabelled ननु भुजोऽनवने paragraph
+v2 bhavadipika 737 (pp347-348) includes the unlabelled सोऽसिद्ध इति paragraph; साम्पादयति, ज्ञानपूर्वकत्वासङ्ग्रहः kept as printed
+v2 bhavadipika 743 is pp350-351 (p352 is भावप्रकाशः); includes the unlabelled ननु गुणस्त्वसतोऽपि, सङ्करं प्रत्याह, भास्करं प्रत्याह paragraphs; करणप्रतियोगिकात्यान्ताभव, करणात्यन्ताभावस्ययाप्य, प्रत्यावायं kept as printed
