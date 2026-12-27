@@ -60,3 +60,10 @@ p343-344 (1004): the quoted verse is printed twice, first ending 'तत्त�
 p346 (1015): opens 'येन’' with no opening quote, as printed; 'मोक्षीभवितुमिच्छुरपि' as printed. p348 (1024): 'नियमनकरणनियम' as printed.
 p351-352 (1043): 'द्वारान्', 'शङ्कते षष्ठ्या' (printed 'शङ्क ते') as printed. p354 (1053): space before comma 'प्राप्यते ,' as printed.
 p355 (1059): 'मनोध्येयमुच्यत' as printed. p357 (1067): 'अरक्षणकर्तृत्व-अभजनकर्तृत्वयोः' hyphen as printed.
+p360-361 (1077): 'स्पष्ट्यते', 'अन्यथप्रतीतीति' as printed. p363 (1087): 'भगवद्भक्तिषु', 'तात्पर्यानुसारिणी' as printed.
+p365 (1096): 'योगस्त्वया' (verse reads योऽयं योगस्त्वया) and 'सन्देहावस्कन्दितत्व' as printed; heading had no crop, typed from the page.
+p366 (1101): 'तुरेवार्थः' as printed. p368 (1116): 'रमापतावद्वेषः' as printed.
+p370-371: 'अश्वमेधादियाजिनाम्, ।' comma and danda as printed; 'पार्थेत्यादिभिः सार्धचतुर्भिः' as printed.
+p374-376 (1145): 'विहितोप्रत्ययान्तत्वात्', quote before 'लटः शतृ' closes after 'नकारात्', 'भावं प्राप्तशङ्कां' as printed. (Two 'प्राचीनटीकायां' paragraphs as printed.)
+p380 (1154): 'प्रणाडिकया', 'प्रयत्नाद्यतमानः' as printed. p381 (1157): ends 'उत्तमत्वात् ॥ ४६ ॥' as printed.
+p383-385 (1167): 'योजितं' (printed यांजितं?) typed योजितं -- CHECK; 'जड (न)' bracket as printed; ch6 colophon and closing verses typed.
