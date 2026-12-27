@@ -388,3 +388,5 @@ v3 bhavadipika 1044 (pp352-353) includes quoted verse and unlabelled इति �
 v3 bhavadipika 1078 (pp361-362) includes unlabelled अस्मद्व्याख्यानेति paragraph
 v3 bhavadipika 1088 (pp363-364); printed "जगता", "सर्वत्रभगवद्भक्तेषु", "पश्यतितदीय" kept
 v3 SCAN REPEAT: PDF pp377-378 repeat book pp358-359 (PDF pp375-376). Bhavadipika 1146 typed from p376 + p379 (book 359-360); anchor 1147 (pp378-379) is the same piece from the repeated page, not typed again. Printed "तृन्नन्त", "जिज्ञासुःविचारयिता", "पदाध्याहरस्य" kept
+v3 bhavadipika 1155 (pp380-381); printed "तज्जनमारभ्य" kept
+v3 bhavadipika 1168 (pp385-386) ch 6 end, includes unlabelled कृछ्रादेः, एतेनेति, योगमितीति paragraphs, closing verse and colophon; printed "आधिक्यस्यास्म्भवेन", "ब्रह्मपरोक्षज्ञानिभ्यो", "कृछ्र", "ध्यास्वरूप" kept
