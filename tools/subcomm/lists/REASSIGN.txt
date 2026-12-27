@@ -117,3 +117,5 @@ New id 610 -> 11.16.4 (p238; the block finder missed it; the heading has no dash
 761 p289-290 ends at the pramanas; new 762 -> 11.55.v (p290: the 11.55 gloss, printed before 51-54, with the closing verses and the ch11 colophon); 764-767 -> 11.51.v to 11.54.v
 788 pp302-303 only (p304 top is Bhavadipika)
 795 pp305-308 (p309 is Bhavadipika); अम्भ्रणी as printed (pp305, 307)
+824 includes the 12.1 गीताक्षरार्थ (pp325-326)
+827 -> 12.2.v (p328 only); 833 runs pp330-333 (block finder stopped at p331)
