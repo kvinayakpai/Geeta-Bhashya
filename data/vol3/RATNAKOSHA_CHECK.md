@@ -71,3 +71,5 @@ p424 अनुपङ्गसिद्धः printed (for अनुषङ्ग)
 p426 अवादिभोगात् printed (for अबादि), kept
 p427 अन्योन्यसमुचये printed, kept
 p432 अवादिनां printed, kept
+p437 पूवमिन्द्रशब्देन printed, kept
+p450 piece ends ॥ ८-१० ॥ as printed (on 7.9-11)
