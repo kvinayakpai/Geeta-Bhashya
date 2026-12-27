@@ -80,7 +80,7 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 Order: volume 1 (introduction, chapter 1, chapter 2.1 to 2.48), then volumes 2, 3
 and 4 as soon as their split copies are available.
 
-### Phase 2: The commentaries (Prameyadipika with Kannada meanings, Bhavapradipika and Bhavaprakashika in Kannada script; meanings for those two next, then the sub-commentaries)
+### Phase 2: The commentaries (Prameyadipika, Bhavapradipika and Bhavaprakashika done: Kannada script and labelled Kannada meanings; the six sub-commentaries next)
 Same steps (segment, verify, Kannada script, Kannada meaning) for the commentary
 layers, in this order:
 1. प्रमेयदीपिका (Jayatirtha)
@@ -164,3 +164,4 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
 - Dec 27: Bhavapradipika (Padmanabhatirtha) volume 4, chapters 9 to 18: 220 pieces in Kannada script. Blocks 530, 1201 and 1440 were left out: they continue Srinivasa's Bhavadipika (श्री.टि.), one of the sub-commentaries, and are kept for that work. The Bhavapradipika is now in Kannada script for all 18 chapters (618 pieces); its Kannada meanings come next, after the Bhavaprakashika script.
 - Dec 27: Bhavaprakashika (Sri Naraharitirtha) typed from the page images and in Kannada script: volume 1 (introduction to 2.48) 92 pieces, volume 2 (2.49 to 3.43) 139, volume 3 (4.1 to 8.4) 168, 399 in all. Volume 4 has none. In this edition the Bhavaprakashika stops at 8.4: its last piece ends with "......" and a colophon whose chapter name is left as dots (PDF p559, book p540). Left out: vol 2 block 109 (sub-commentary text on the repeated PDF pages 77-78); vol 3 p621 "प्रमेयदीपिका (न.टी.)" is a misprinted Prameyadipika label (this edition often prints (न.टी.) after Prameyadipika). Vol 3 block 1510 (7.27) is printed under the Bhavaprakashika label but reads like a sub-commentary gloss; kept as printed.
 - Dec 27: Checked every commentary page label in the OCR against the typed pieces. The block finder had skipped 16 pieces, now added from the page images: Bhavaprakashika 2.50, 2.64, 3.17, 3.30, 3.42, 4.15, 5.17, 6.6, 7.27 (second piece), 8.4 (last piece); Prameyadipika 5.24 (third piece) and 10.0, both with Kannada meanings; Bhavapradipika 11.37-41, 12.1 (two pieces), 12.12, 12.20, 13.26-28, 15.3, 15.7-8. No label page is now left without its piece.
+- Dec 27: Kannada meanings (machine-made, labelled ಯಂತ್ರ ಅನುವಾದ) done for the Bhavapradipika (all 18 chapters, 626 pieces) and the Bhavaprakashika (chapter 1 to 8.4, 399 pieces). Page footer and introduction note updated. Next: the six sub-commentaries on the Prameyadipika, Kannada script first, then meanings.
