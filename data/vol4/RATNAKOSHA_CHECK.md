@@ -2,3 +2,7 @@
 p37 अव्ययीभावत्वेनव्ययीभावत्वे printed, kept
 p40 अङ्गुष्ठेतीति इति, बहिर्योगउपसंव्यान printed, kept
 p45 मूर्ति देहो, चशब्द तुशब्दार्थः printed, kept
+p48 असङ्गतत्वात् printed, kept
+p50 सर्वत्रपन्नयोः printed, kept
+p51 अक्षरार्थस्तुप्रतिज्ञात printed (no space), kept
+p54 सुधातोऽर्थोवगन्तव्यः printed, kept
