@@ -92,3 +92,5 @@ p599 उचिक्रमिषु: print reads उचिक्रमिपु?
 GAP: book pp 582-583 (between PDF 600 and 601) missing: rest of the 8.10 commentaries, Ratnakosha on 8.10 second bhashya lost
 p605 सध्येयं, योगभरण printed, kept
 p613 आब्रह्मभवनात्, पृथिव्यसम्बन्धिनां, अर्वाक्तना printed, kept
+p632 paragraph "ता देवता उद्देशेन ..." printed with no गीताक्षरार्थस्तु heading (reads as the 8.24 gloss), typed as printed inside 1861
+p631 आह– च printed (p632), kept

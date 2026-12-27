@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-27 18:28 UTC, after commit "Ratnakosha vol 3: chapter 8, verses 17 to 24 (first part), in Kannada script".
+Last updated: 2026-12-27 18:30 UTC, after commit "Ratnakosha vol 3 complete: rest of chapter 8 (8.24-8.28) with colophon, in Kannada script".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -25,15 +25,15 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavabodha (Raghuttamatirtha, sub-commentary) | all 18 chapters (vol 1: 75, vol 2: 102, vol 3: 107, vol 4: 150) | not started on the page; vol 1 meanings 39 of 75 drafted in `data/vol1/bhavabodha_meanings_kn.json`, not built |
 | Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
 | Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
-| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 7 (vol 1: 169, vol 2: 149, vol 3 so far: 236) | not started |
+| Bhavaratnakosha (Sumatindratirtha, सु.टि.) | introduction to end of chapter 8 (vol 1: 169, vol 2: 149, vol 3: 236) | not started |
 
 ### Where the Ratnakosha typing stopped
-- Volume 3 (chapters 4 to 8) is typed through 8.24 (first piece): last block 1852 (PDF pp 625-626).
-- Next block: 1861 (8.24, PDF pp 629-632), then 1865, 1867 (p 634 has two headings), 1873, 1880 (last vol 3 block, end of chapter 8, with colophon).
+- Volume 3 (chapters 4 to 8) is typed through the end of chapter 8 (last block 1880, PDF p 637, with the chapter 8 colophon). Volume 3 is complete.
+- Next block: volume 4 starts: first block in `tools/subcomm/lists/v4_ratnakosha_cf.txt` (chapter 9), anchors in `v4_ratnakosha_anchor.txt`, offset `1-41:28,42-:26`; book pp 14-15 (9.2 commentaries) are missing from the scan.
 - Then volume 4 (chapters 9 to 18): 436 blocks in `tools/subcomm/lists/v4_ratnakosha_cf.txt`.
 
 ### What is left, in order
-1. Ratnakosha vol 3: chapters 7 and 8 (blocks 1177 onward).
+1. Ratnakosha vol 3: done (chapters 4 to 8; the 8.10 scan gap is marked).
 2. Ratnakosha vol 4: chapters 9 to 18.
 3. Bhavadipika (Srinivasa, श्री.टि.) in Kannada script. Pieces found printed under other labels are held in `tools/subcomm/lists/v*_bhavadipika_hold.txt`.
 4. Bhavaprakasha (कृ.टि.) in Kannada script.
