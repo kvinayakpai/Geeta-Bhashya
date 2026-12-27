@@ -282,3 +282,5 @@ v2 bhavadipika 220: कर्तव्यत्वानुक्ते, वै�
 v2 bhavadipika 257: कर्मधारयादिनिर्व्याख्यायत kept as printed; 266: ब्राह्मण । पाण्डित्यं as printed
 v2 bhavadipika 288: ज्ञानिन समाधिस्थत्वमेव kept as printed; 297: नत्वन्य प्रजापतिर्दक्षः kept as printed
 v2 bhavadipika 307: प्रश्नप्रकरणं kept as printed
+v2 bhavadipika 335 (pp170-172) includes the unlabelled paragraphs from विरोधः दोषः to नानुगम इत्याहुः (gloss the paragraph printed before the label on p170; same pattern as v1 454); अम्प्रज्ञातसमाधिस्थे, सम्प्रज्ञातरूपोभयविध, सम्भवत असम्भव kept as printed
+v2 bhavadipika 344: सर्वकामप्रहाणिमन्त kept as printed
