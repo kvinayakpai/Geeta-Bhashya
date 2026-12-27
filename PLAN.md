@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-27 22:22 UTC, after commit "Bhavadipika vol 4: chapter 9 begins, in Kannada script".
+Last updated: 2026-12-27 22:23 UTC, after commit "Bhavadipika vol 4: chapter 9, verse 2, in Kannada script".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -29,8 +29,8 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavadipika (Srinivasa, श्री.टि.) | in progress: vols 1-3 done (106 + 147 + 185 pieces); vol 4 at 9.2 | not started |
 
 ### Where the Bhavadipika typing stopped
-- Bhavadipika is typed through: vol 4, 9.2 (last block 19, PDF p33); vol 4 held pieces 1175, 1733, 1776 added.
-- Bhavadipika next block: vol 4, block 28 (pp37-38)
+- Bhavadipika is typed through: vol 4, 9.2 (last block 36, PDF p41).
+- Bhavadipika next block: vol 4, block 52 (pp48-49)
 - Anchor lists: `tools/subcomm/lists/vV_bhavadipika_anchor.txt` (made with `sb/anchor.py V bhavadipika`). Pieces already typed earlier from other labels are in `vV_bhavadipika_hold.txt` and go in with the volume.
 - Push with `K=bhavadipika V=N ./push2.sh "msg" "typed-through" "next" "status-cell"` from the work folder.
 
