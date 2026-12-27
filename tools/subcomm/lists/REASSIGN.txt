@@ -74,3 +74,6 @@ v3 block 1157 (p381): Ratnakosha on verse 6.46, printed before verse 6.47 and th
 1455 (p495, on verse 7.21 printed before the joint bhashya) -> 7.21-22.0
 1445 pages set to 493
 1464 -> 7.23.v (verse 7.23 has no bhashya)
+1543 pages set to 518,519 (p520 starts Bhavadipika)
+1554 (p525, 7.30 piece with ch7 colophon) -> 7.29-30.2, pages 525 only
+1559 (new id; pp526-527, unlabelled गीताक्षरार्थस्तु on 8.1 printed after the verse, before the joint 8.1-2 bhashya) -> 8.1-2.0

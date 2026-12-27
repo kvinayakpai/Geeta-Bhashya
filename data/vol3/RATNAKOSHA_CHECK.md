@@ -79,3 +79,4 @@ p490 गीताक्षरास्तु printed (for गीताक्ष�
 p496 वहुत्वादिति printed, kept; p497 निरायासोक्तम् printed, kept
 p502 बुहमानविरुद्धत्वात् printed (for बहुमान), kept; p503 तद्भक्त्यो printed, kept CHECK
 p508 मायाया सा मम यथा बन्धिका printed, kept
+p526 परोक्ष्येण, सधियज्ञं printed, kept
