@@ -63,7 +63,7 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 - Volume 1: downloaded, every page rendered and OCR'd (Sanskrit).
 - Volumes 2 to 4: split parts downloaded and joined (587, 638 and 750 pages); every page OCR'd.
 
-### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (in progress: volumes 1 to 3 done)
+### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (bhashya done for all 4 volumes; commentaries next)
 1. **Segment** each volume into units: introduction sections and, for each
    verse, shloka, bhashya portions and each commentary, with book page and PDF
    page for every piece.
@@ -140,3 +140,11 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
   meaning for all. The scan is missing book pages 582-583 (after 8.10) and
   repeats PDF 377-378. Details in `data/vol3/CHECK.md`. Web page now shows
   chapters 1 to 8. Volume 4 next.
+- 2026-12-27: Volume 4 (chapters 9 to 18) done: 233 passages checked against
+  the page images, in `data/vol4/`, Kannada script and machine-made Kannada
+  meaning for all. The scan is missing book pages 14-15 (9.2 commentaries; the
+  bhashya is complete). This edition numbers chapter 13 one ahead of the
+  Bhagavadgita repo (it counts Arjuna's question as 13.1); passages are stored
+  under the repo numbering. Details in `data/vol4/CHECK.md`. Madhva's bhashya
+  is now on the web page for all 18 chapters. Commentaries (Prameyadipika
+  first) next.
