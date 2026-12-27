@@ -70,3 +70,4 @@ p400 अध्याहरकल्पकत्वम्; p401 उत्तर�
 p408 अडम्भित्वम् (print डम्भ), देवलयादिरूपः p410 printed, kept
 p410 क्वचित्पाठः (print कचित्?), तत्वज्ञानार्थदशनम् printed, kept
 p445 गह्यते kept as printed
+p456 संयोज्यति kept as printed

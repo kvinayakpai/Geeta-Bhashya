@@ -140,3 +140,6 @@ p423 अमानित्वादिनोक्तं: print smudged (अ:ग
 p429 अपक्षयेति kept as printed (p430 विकारापक्षयेति)
 1096 includes 13.21 गीताक्षरार्थ (ed 13.22)
 1104 covers pp 435-437 only (p438 is Bhavadipika and Bhavaprakasha)
+1154 includes the गीताक्षरार्थ for ed 13.23 and 13.24 (repo 13.22-23)
+1161 includes the गीताक्षरार्थ for ed 13.25-26 (repo 13.24-25)
+1168 covers pp 465-466; includes the गीताक्षरार्थ for ed 13.27-29 (repo 13.26-28)
