@@ -61,9 +61,9 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 
 ### Phase 0: Sources (done)
 - Volume 1: downloaded, every page rendered and OCR'd (Sanskrit).
-- Volumes 2 to 4: split parts downloaded and joined (587, 638 and 750 pages); OCR running.
+- Volumes 2 to 4: split parts downloaded and joined (587, 638 and 750 pages); every page OCR'd.
 
-### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (in progress: volume 1 done)
+### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (in progress: volumes 1 and 2 done)
 1. **Segment** each volume into units: introduction sections and, for each
    verse, shloka, bhashya portions and each commentary, with book page and PDF
    page for every piece.
@@ -129,3 +129,9 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
   machine-made Kannada meanings for all 107 in `data/vol1/bhashya.json` and
   `data/vol1/bhashya_kn.md`. Uncertain readings listed in `data/vol1/CHECK.md`.
   Volume 2 next.
+- 2026-12-27: Volume 2 (2.49 to end of chapter 3) done: 147 passages checked
+  against the page images, in `data/vol2/`, Kannada script and machine-made
+  Kannada meaning for all. The scan is missing book pages 228-229 (start of the
+  2.72 bhashya) and repeats two pages; volume 3 has the same pattern. Details
+  in `data/vol2/CHECK.md`. Book page numbers now follow a per-range offset
+  (`tools/book_page_map.py`, `tools/find_repeated_pages.py`).

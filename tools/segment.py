@@ -60,14 +60,50 @@ def classify(s):
         return 'ratnakosha'
     return None
 
+KEYS = [
+    ('prameyadipika', r'प्रमेयदी|परमेयदी|मेयदीपिका'),
+    ('pradipika', r'भा.?व?प्रदीपिका|भावप्रदी'),
+    ('bhavabodha', r'भाव[बव]ोध|बोधाभिधा'),
+    ('vakyarthapradipa', r'वाक्यार्थ|ाक्यार्थप्रदीप'),
+    ('ratnakosha', r'र.{0,3}कोश|रत्नको|रत्रको'),
+    ('bhavadipika', r'भा[वब]दीपिका'),
+    ('bhavadipa', r'भा[वब]दीप'),
+    ('prakashika', r'प्रका.िका|प्रका.ि'),
+    ('bhavaprakasha', r'भावप्रका'),
+]
+
+def search_heading(s):
+    for key, rx in KEYS:
+        if re.search(rx, s):
+            return key
+    return None
+
+INLINE = re.compile(r'^\s*(\S{2,25})\s*\(([^)]{1,10})\)\s*[-–—]\s*')
+ABBR = [('पां', 'vakyarthapradipa'), ('रा', 'bhavadipa'), ('सु', 'ratnakosha'), ('श्री', 'bhavadipika'),
+        ('भ्री', 'bhavadipika'), ('कृ', 'bhavaprakasha'), ('ज', 'prameyadipika'), ('प', 'pradipika'),
+        ('न', 'prakashika'), ('र', 'bhavabodha')]
+
+def inline_label(line):
+    m = INLINE.match(line)
+    if not m:
+        return None, None
+    key = search_heading(norm(m.group(1)))
+    if not key:
+        ab = norm(m.group(2))
+        for a, k in ABBR:
+            if ab.startswith(a):
+                key = k
+                break
+    return (key, line[m.end():]) if key else (None, None)
+
 def heading_of(line):
     s = norm(line)
     if not s:
         return None
     if len(s) <= 18:
-        return classify(s)
-    if len(s) <= 90 and re.search(r'विरचित|कृता|प्रणीता', s) and s.startswith(('श्री', 'भ्री', 'श्र')):
-        return classify(s)
+        return classify(s) or search_heading(s)
+    if len(s) <= 70 and re.search(r'विरचित|प्रणीत|कृता|टिप्पणी|टीका', s) and not re.search(r'इति|॥', s):
+        return search_heading(s)
     return None
 
 def main():
@@ -117,6 +153,10 @@ def main():
             h = heading_of(ln)
             if h:
                 start(h, p)
+                continue
+            k, rest = inline_label(ln)
+            if k:
+                start(k, p, rest.strip())
                 continue
             if re.search(r'(प्रथमो|द्वितीयो|तृतीयो)ऽध्यायः\s*$', ln) and len(ln) < 50:
                 start('chapter', p, ln.strip())

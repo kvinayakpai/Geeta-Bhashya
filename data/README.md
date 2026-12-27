@@ -9,3 +9,4 @@ Each `volN/` folder holds Madhva's Gita Bhashya for that volume.
 - `CHECK.md`: readings a native reader should look over.
 
 Rebuild with `python3 tools/build_bhashya.py 1 data/vol1/bhashya_dev.tsv 53 data/vol1/meanings_kn.json` (53 = PDF page minus book page).
+Volume 2: `python3 tools/build_bhashya.py 2 data/vol2/bhashya_dev.tsv "1-76:17,77-246:19,247-:17" data/vol2/meanings_kn.json` (the offset changes where the scan repeats or skips pages).
