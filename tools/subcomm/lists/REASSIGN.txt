@@ -303,3 +303,5 @@ v2 bhavadipika 662: नियोजसीत्येव kept as printed
 v2 bhavadipika 671 (pp316-317) includes the unlabelled घोरे and ननु वृद्धस्य च paragraphs; नियोजनमयुक्तममिति, बुद्धप्रशस्ययोः kept as printed
 v2 bhavadipika 684 (pp321-324) includes the unlabelled grammar paragraphs through व्याकरणशौण्डैरिति; भविष्यमि kept as printed
 v2 bhavadipika 694 (pp328-329) includes the unlabelled ननु तत्र तस्येव paragraph
+v2 bhavadipika 720 is p338 only
+v2 bhavadipika 729 is pp342-343 (p344 opens with the continuation after भावप्रकाशः); includes the unlabelled ननु भुजोऽनवने paragraph
