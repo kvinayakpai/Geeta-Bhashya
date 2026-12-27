@@ -259,3 +259,5 @@ v1 bhavadipika 802: स्पष्टनम् अशोकस्पष्ट�
 v1 bhavadipika 813: इश्वरप्रतिबिम्बत्वेऽपि, ईश्वरप्रतिबिम्बस्येत्यर्थ ॥ kept as printed
 v1 bhavadipika 864: किंन, निष्ठाकरणंतु, सन्देहोत्पत्त्येत्यर्थः kept as printed; 874: unbalanced quotes as printed
 v1 bhavadipika 889: भोगैश्वैर्यावगति, स्यादितिभावः kept as printed; 899: कथुमित्यत, इत्युदाह्मणानि kept as printed; सखायाविति read (ख as in this font)
+v1 bhavadipika 916: भाष्यस्यर्थमाह, प्राप्तीर्थः kept as printed
+v1 bhavadipika 943: गूढोत्मा kept as printed
