@@ -348,3 +348,4 @@ v3 bhavadipika 120 (p60) includes the unlabelled ननु कर्मणा �
 v3 bhavadipika 157 (pp75-76) includes the unlabelled निर्देशेति paragraph and its verse
 v3 bhavadipika 174 is p82 only, includes the unlabelled ननु परमार्थतो paragraph; 183 (p86) includes the unlabelled ननु ज्ञानस्य paragraph
 v3 bhavadipika 202 (pp93-94) includes the unlabelled नन्वेवं ज्ञान्याचारस्य and पूर्वतरत्वस्येति paragraphs; printed अतस्त्वाप्यपरोक्षज्ञानित्वात् kept
+v3 bhavadipika 267 (p114) includes the unlabelled अनभिमानम् paragraph
