@@ -449,3 +449,5 @@ v3 bhavadipika 1738 (p597); printed "व्यचष्टे" kept
 v3 bhavadipika 1743 (p598)
 v3 bhavadipika 1752 (p599); printed hyphen in "किञ्चिदसाधारण-मित्याहेत्यर्थः" kept
 v3 bhavadipika 1759 is p602 only; includes unlabelled एतदभ्यधिकम् paragraph; printed "पानेनश्रवणेन", "सारंपरम्परया", "यथोबोधम्", "बलेनस्वल्प" kept
+v3 bhavadipika 1767 (p605); printed "मुक्तिः प्राप्त्यर्थम्", "सत्यनेन" kept
+v3 bhavadipika 1777 (p607)
