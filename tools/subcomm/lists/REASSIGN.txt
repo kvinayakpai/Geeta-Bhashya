@@ -462,3 +462,5 @@ v3 bhavadipika 1845 (p624)
 v3 bhavadipika 1853 (pp626-627); printed "इत्यपलक्षणम्" kept
 v3 bhavadipika 1862 (pp632-633) includes unlabelled ननु भाष्यप्रमाणयोः and प्रमाणे च paragraphs; printed "सम्भवतिति", "अभिजिदादिनां", "एकदोवङ्", "तुलासङ्क्रमणादिभिमानि" kept
 v3 bhavadipika 1874 (p636) includes ch 8 closing verse (numbered ॥ १ ॥ as printed) and colophon
+v4 bhavadipika 10 (p31) ch 9 opens with heading "श्रीनिवासतीर्थविरचिता भावदीपिका" (not typed, as a label) and the opening verse (typed); printed "ब्रह्मअध्यात्मादि", "तद्विदु" kept
+v4 bhavadipika 19 (p33)
