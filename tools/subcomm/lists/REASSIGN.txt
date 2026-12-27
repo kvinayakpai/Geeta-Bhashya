@@ -459,3 +459,5 @@ v3 bhavadipika 1818 (p619) includes quoted lines (printed "रात्रिश
 v3 bhavadipika 1831 (p622)
 v3 bhavadipika 1838 (p623)
 v3 bhavadipika 1845 (p624)
+v3 bhavadipika 1853 (pp626-627); printed "इत्यपलक्षणम्" kept
+v3 bhavadipika 1862 (pp632-633) includes unlabelled ननु भाष्यप्रमाणयोः and प्रमाणे च paragraphs; printed "सम्भवतिति", "अभिजिदादिनां", "एकदोवङ्", "तुलासङ्क्रमणादिभिमानि" kept
