@@ -39,3 +39,13 @@ p249-250 (737): 'लूनसंशयविपर्ययतादशाया
 p251-252 (745): second paragraph (gita akshara meaning, no label) kept inside the piece. p252 (748): पद्भ्यासादप्रत्ययवशात् as printed; piece printed under verse 5.27, anchored to the 5.27-28 bhashya.
 p254-256 (756): 'प्राणायामः .......॥' line of dots as printed (verse half not given); 'अलग्नकं', 'बाधः ॥ यदि' as printed.
 p258-259 (766): 'ध्यानकर्माहेति', 'विद्यैव तु निर्धारणात्’' (opening quote missing), as printed; ch5 colophon typed.
+p262-264 (775): 'अप्रयत्नात्समाधिश्च ....॥' dots as printed; 'सहाहेति', 'निष्क्रिययतेः' as printed.
+p267-268 (785): 'साङ्ख्याद्यभिमतदधिकारिनिरासाय', 'असन्यस्तसङ्कल्पः' as printed; second paragraph ends ॥ १ ॥ though inside the 6.2 piece, as printed.
+p270-271 (795): opening quote before 'कर्म यावता' not closed; 'कालेयत्वोक्त्या' as printed; piece ends without verse number (next: Bhavadipika).
+p274-275 (804): quote before 'कियत्पर्यन्तं' and 'अपरोक्षज्ञानिनः इति भाष्यं' not closed, as printed; 'प्रायुङ्क्तेति' as printed; piece ends without verse number (next: Bhavadipika).
+p278 (812): 'सम्यक्च' as printed. p280-281 (822): 'प्रयत्नं विना विषयानुषङ्ग इत्यत्र' and 'स्वरूपत्यागं' as printed.
+p283 (832): 'वाचोरीत्या' as printed. p285 (841): verse quote closes '॥' without quote mark, as printed; 'इत्यभापतेति' as printed (इत्यभाषत?) CHECK.
+p288-289 (851): 'प्रतीपमन्य ऊर्मिः', 'भावनाच्च', 'स च न मरति’‘म्रियते’' quote marks as printed; piece ends without verse number (next: Bhavadipika).
+p291-292 (857): 'अनश्व इति यथा इति', 'उपकार्येव', 'वर्तेत वर्तत' as printed.
+p294-295 (867): crop on p295 ran on into Bhavadipika; piece ends 'भवतीत्यर्थः ।'. p297-298 (875): 'परोत्प्रेक्षितार्थस्य', 'अन्यफलिकाशिल्पे' as printed; ends without verse number.
+p303-305 (883): 'वर्तमानत्वअतीतत्वार्थकत्वेन', 'इतिप्रत्ययस्यापि' (for इनि), '॥ ७.८ ॥' with a dot, as printed; quote opened before 'कूटोऽस्त्री' not closed.
