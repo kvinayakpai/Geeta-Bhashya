@@ -440,4 +440,6 @@ v3 bhavadipika 1664 (p567)
 v3 bhavadipika 1672 (p570); printed "यत्तच्छब्दाध्याहरेण" kept
 v3 bhavadipika 1680 (pp575-576) includes three unlabelled paragraphs (ननु आत्माधिकार, नन्वात्माभिमाना, ननु तत्कारणं); printed "इत्येतत्र", "इत्येनेन" kept
 v3 bhavadipika 1689 (p578)
-v3 bhavadipika 1699 (pp583-586) includes five unlabelled paragraphs (अत्र लटः, नन्विदं, ननु लक्षणे, ननु क्रियायाः, अस्येति); printed "लट;", "अधीयनो", "व्याख्याततत्वेन", "प्रथमासमानधिकरणे", "अपवादवलेन", "शायानाः" typed as printed where read; kept
+v3 bhavadipika 1699 (pp583-586) includes five unlabelled paragraphs (अत्र लटः, नन्विदं, ननु लक्षणे, ननु क्रियायाः, अस्येति); printed "लट;", "अधीयनो", "व्याख्याततत्वेन", "प्रथमासमानधिकरणे", "अपवादवलेन" kept
+v3 bhavadipika 1707 (p589)
+v3 bhavadipika 1714 (p591)
