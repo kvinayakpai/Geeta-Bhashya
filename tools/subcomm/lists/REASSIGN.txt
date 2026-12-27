@@ -357,3 +357,4 @@ v3 bhavadipika 398 (p149) includes unlabelled साधनप्रकार and
 v3 bhavadipika 452 (pp159-160) ch 4 end, closing verse and colophon included
 v3 bhavadipika 463 (p163) ch5 opening verse included, unlabelled भाष्ये paragraph included; 478 is p167 only, includes unlabelled ननु paragraph
 v3 bhavadipika 488 is p170 only; 497 is p174 only, includes unlabelled तत्समर्थे paragraph (p175 अक्षरार्थस्तु paragraph is already in the Ratnakosha, not repeated)
+v3 bhavadipika 508 p178; 518 p181, includes unlabelled ननु and पृथक्त्वाभाव paragraphs; printed निश्रेयस kept
