@@ -397,3 +397,7 @@ v3 bhavadipika 1222 (pp409-410) includes unlabelled ननु जगत्प्
 v3 bhavadipika 1230 is p413 only; it repeats lines of 1222 as printed (इदं त्विति, प्रकृतिद्वारक), kept; printed "इदीदं", "मदधीनप्रकृतेर्जत्कारणत्वात्" kept
 v3 bhavadipika 1239 (pp417-418) includes quoted verse and इति वक्ष्यमाण paragraph; printed "घ्रणमेव" kept
 v3 bhavadipika 1249 (pp420-421); printed "अधिकविषेधसिद्धेः" kept; p421 unlabelled उत्तरप्रघट्टक paragraph follows Bhavapradipika, left to it
+v3 bhavadipika 1258 (p423) printed "प्रकारणसमाप्ति" kept; 1265 (p425)
+v3 bhavadipika 1273 is p426 only; printed spacing "उपासनारूपार्था न्तरपक्षे", "शङ्क ते" kept
+v3 bhavadipika 1281 (p428)
+v3 bhavadipika 1289 (p431); printed "काम्यत व्युत्पत्त्या" kept
