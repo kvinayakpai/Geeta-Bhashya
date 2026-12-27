@@ -261,3 +261,6 @@ v1 bhavadipika 864: किंन, निष्ठाकरणंतु, सन�
 v1 bhavadipika 889: भोगैश्वैर्यावगति, स्यादितिभावः kept as printed; 899: कथुमित्यत, इत्युदाह्मणानि kept as printed; सखायाविति read (ख as in this font)
 v1 bhavadipika 916: भाष्यस्यर्थमाह, प्राप्तीर्थः kept as printed
 v1 bhavadipika 943: गूढोत्मा kept as printed
+v1 bhavadipika 964: प्रकरान्तरेण, व्याचष्ट, कर्मगात्रकरणे, इत्यनेनेर्थः kept as printed
+v1 bhavadipika 971: स्थरीकरणं, चतुर्मुखोपदेशायोग्यत्वं kept as printed
+v1 bhavadipika 987: निष्कामकर्माकृत्वा, ज्ञानादेर्लभात्, महाफललभेन kept as printed; 993: शङ्कानुदयेनेवेत्यनेन as printed
