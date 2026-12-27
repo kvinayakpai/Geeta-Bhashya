@@ -63,7 +63,7 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 - Volume 1: downloaded, every page rendered and OCR'd (Sanskrit).
 - Volumes 2 to 4: split parts downloaded and joined (587, 638 and 750 pages); OCR running.
 
-### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (starts now, volume by volume)
+### Phase 1: Madhva's Bhashya in Kannada script and Kannada meaning (in progress: volume 1 done)
 1. **Segment** each volume into units: introduction sections and, for each
    verse, shloka, bhashya portions and each commentary, with book page and PDF
    page for every piece.
@@ -123,3 +123,9 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
   limit. Plan written; Phase 1 started on volume 1.
 - 2026-12-27: Volumes 2 to 4 split in Drive by the Colab script (2 parts each),
   downloaded, joined and checked for continuity at each split. 2,537 pages in all.
+- 2026-12-27: Phase 1, volume 1 done. Madhva's bhashya (introduction and
+  verses 2.11 to 2.48; chapter 1 has no bhashya) read against the page images
+  line by line: 107 passages in `data/vol1/bhashya_dev.tsv`. Kannada script and
+  machine-made Kannada meanings for all 107 in `data/vol1/bhashya.json` and
+  `data/vol1/bhashya_kn.md`. Uncertain readings listed in `data/vol1/CHECK.md`.
+  Volume 2 next.
