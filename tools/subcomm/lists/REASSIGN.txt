@@ -377,3 +377,6 @@ v3 bhavadipika 876 (p298) includes unlabelled ननु हेतुः and अ�
 v3 bhavadipika 884 is pp305-306 (anchor listed 307), includes unlabelled ननु कूटशब्द, नन्वत्र ष्टुना, quoted verse, यथा षण्णां, क्तप्रत्यय and ननु एवम्भूतः paragraphs; printed "सोमयोजी"/"सोमयाजी", unmatched quotes kept
 v3 bhavadipika 894 (pp312-314) includes unlabelled सुहृदादिषु, अत्र केचित्, quoted lines, त्रिविधा verses and इति महाभारत paragraphs; printed "साधुपपादिषु", "इत्येव न. किन्तु’", "लापनिकासमये", "सुहृत्त्वदेः" kept
 v3 bhavadipika 902 (pp318-320) includes unlabelled आद्ये, समीचीन, वक्ष्यमाणेति and असुरनिष्ठा paragraphs; printed "भुञ्ज्युः", "तन्न प्रियं", "उत्तमताज्ञाकं", "अवधारणार्तं", "न, तु किन्तु", "तत्कुतः।" kept
+v3 bhavadipika 911 (pp324-325); printed "गकारस्थाकारस्य" kept
+v3 bhavadipika 917 (pp327-328) includes unlabelled ननु गोमहिष्यो, ननु सुहृदादिषु and नन्वेतत् paragraphs; printed "इररापेक्षयोत्तमत्वम्", "इत्युत्यते" kept
+v3 bhavadipika 924 is p330 only
