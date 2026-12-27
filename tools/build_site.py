@@ -41,7 +41,8 @@ gaps = {
 }
 # Commentaries, each piece tied to a bhashya passage or to a verse.
 COMMS = [('bhavapradipika', 'ಭಾವಪ್ರದೀಪಿಕಾ · ಶ್ರೀಪದ್ಮನಾಭತೀರ್ಥರು'), ('bhavaprakashika', 'ಭಾವಪ್ರಕಾಶಿಕಾ · ಶ್ರೀನರಹರಿತೀರ್ಥರು'), ('prameyadipika', 'ಪ್ರಮೇಯದೀಪಿಕಾ · ಶ್ರೀಜಯತೀರ್ಥರು'),
-         ('bhavabodha', 'ಭಾವಬೋಧ · ಶ್ರೀರಘೂತ್ತಮತೀರ್ಥರು (ಪ್ರಮೇಯದೀಪಿಕೆಯ ಟಿಪ್ಪಣಿ)')]
+         ('bhavabodha', 'ಭಾವಬೋಧ · ಶ್ರೀರಘೂತ್ತಮತೀರ್ಥರು (ಪ್ರಮೇಯದೀಪಿಕೆಯ ಟಿಪ್ಪಣಿ)'),
+         ('bhavadipa', 'ಭಾವದೀಪ · ಶ್ರೀರಾಘವೇಂದ್ರತೀರ್ಥರು (ಪ್ರಮೇಯದೀಪಿಕೆಯ ಟಿಪ್ಪಣಿ)')]
 comm_by_passage, comm_by_verse = {}, {}
 for name, label in COMMS:
     for v in (1, 2, 3, 4):
