@@ -199,3 +199,5 @@ p567 व्याव्यारहो kept as printed
 1604, 1605 are गीताक्षरार्थ only for 17.21-22, anchored .v. p643 कर्मण (print कर्मण) kept
 p647 जगत्योतः, स्थितेरति kept as printed
 1643 includes the 17.23 गीताक्षरार्थ (pp 651-652); 1646 is the 17.24 गीताक्षरार्थ, anchored 17.24.v (no bhashya); 1651 includes the 17.25 गीताक्षरार्थ. p651 अयोगापाता-दित्यर्थः, p652 जगत्योतं, p653 ब्रह्मवादिना, यज्ञादेराशब्दार्थ, p654 प्रवर्तन्ते kept as printed
+1658 runs pp 657-660 and includes the 17.26 गीताक्षरार्थ; p657 अवक्ष्यद्, तत्स्मरपूर्वकमेव, तद्वक्त्या, p658 सन्नामकम्, p659 सत्तापादन, फलानभिसन्धिपूर्वकत्व-रूप kept as printed
+1663 is anchored 17.27.v (list default) and includes the 17.27 गीताक्षरार्थ; 1671 includes the 17.28 गीताक्षरार्थ and the ch17 colophon; p666 श्रुतीः, यज्ञदानतपस्तु kept as printed
