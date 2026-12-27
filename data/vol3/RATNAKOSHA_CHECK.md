@@ -77,3 +77,5 @@ p473 नस्यैव तद्यथा printed (line end unclear: नस्�
 p474 वहुतरज्ञान printed, kept
 p490 गीताक्षरास्तु printed (for गीताक्षरार्थस्तु), kept; ॥ १७. १८ ॥ as printed
 p496 वहुत्वादिति printed, kept; p497 निरायासोक्तम् printed, kept
+p502 बुहमानविरुद्धत्वात् printed (for बहुमान), kept; p503 तद्भक्त्यो printed, kept CHECK
+p508 मायाया सा मम यथा बन्धिका printed, kept
