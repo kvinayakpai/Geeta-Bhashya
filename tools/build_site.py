@@ -40,7 +40,7 @@ gaps = {
     '9.2': 'ಪುಸ್ತಕದ ಪ್ರತಿಯಲ್ಲಿ ೧೪, ೧೫ನೇ ಪುಟಗಳು ಇಲ್ಲ. ಅಲ್ಲಿ ಈ ಶ್ಲೋಕದ ವ್ಯಾಖ್ಯಾನಗಳ ಭಾಗವಿತ್ತು; ಭಾಷ್ಯ ಪೂರ್ಣವಾಗಿದೆ.',
 }
 # Commentaries, each piece tied to a bhashya passage or to a verse.
-COMMS = [('bhavapradipika', 'ಭಾವಪ್ರದೀಪಿಕಾ · ಶ್ರೀಪದ್ಮನಾಭತೀರ್ಥರು'), ('prameyadipika', 'ಪ್ರಮೇಯದೀಪಿಕಾ · ಶ್ರೀಜಯತೀರ್ಥರು')]
+COMMS = [('bhavapradipika', 'ಭಾವಪ್ರದೀಪಿಕಾ · ಶ್ರೀಪದ್ಮನಾಭತೀರ್ಥರು'), ('bhavaprakashika', 'ಭಾವಪ್ರಕಾಶಿಕಾ · ಶ್ರೀನರಹರಿತೀರ್ಥರು'), ('prameyadipika', 'ಪ್ರಮೇಯದೀಪಿಕಾ · ಶ್ರೀಜಯತೀರ್ಥರು')]
 comm_by_passage, comm_by_verse = {}, {}
 for name, label in COMMS:
     for v in (1, 2, 3, 4):
