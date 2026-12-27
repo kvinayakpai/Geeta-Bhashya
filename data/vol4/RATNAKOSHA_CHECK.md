@@ -39,3 +39,5 @@ p207 स्थितेरिति भाव (no visarga) printed, kept
 p209 हि भेदे printed, kept
 p215 ॥ १३ ॥ printed at end of ch11 intro piece, kept; p216 इति. (full stop) printed, kept
 p220 इडोपहुतं printed, kept; p222 परव्याख्यान, ‘विश्वत’ printed, kept
+p225 गीताश्लोकद्वयार्थस्तु printed, kept; पुळकितानि printed, kept; देव , स्तुत्य spacing printed
+p227 प्राह, यादव ॥’इति printed, kept; p228 अवगन्तव्य’ quote placement printed, kept

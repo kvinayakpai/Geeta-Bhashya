@@ -105,3 +105,5 @@ New id 429: unlabelled गीताक्षरार्थ on 10.17 (p172), anc
 531 ends with the closing verse and the ch10 colophon (p214 top)
 537 -> 11.0.0; 541 -> 11.1.v; 542 -> 11.2.v; 543 -> 11.3.v (p217 only); 550 -> 11.5.v (p218 only)
 551 -> 11.6.v; 552 -> 11.7.v; 553 -> 11.8.v; 562 -> 11.10.v (p221 only)
+574 -> 11.13.v; 575 -> 11.14.v; 577 -> 11.15.v
+583 includes the 11.16 गीताक्षरार्थ printed at the top of p229 after the Bhavadipika
