@@ -87,3 +87,6 @@ p564 तत्रेवास्मच्छब्दादे printed, kept
 p573 बौद्धेनात्माभिमान printed, kept CHECK
 p577 मद्भद्भावम् printed, kept
 p583 सामाधिकरण्ये, शतृशनचौ, आकार एव printed, kept
+p597 व तम इतीति printed, kept
+p599 उचिक्रमिषु: print reads उचिक्रमिपु? typed उचिक्रमिषु CHECK
+GAP: book pp 582-583 (between PDF 600 and 601) missing: rest of the 8.10 commentaries, Ratnakosha on 8.10 second bhashya lost
