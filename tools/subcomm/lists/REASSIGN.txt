@@ -286,3 +286,5 @@ v2 bhavadipika 335 (pp170-172) includes the unlabelled paragraphs from विर
 v2 bhavadipika 344: सर्वकामप्रहाणिमन्त kept as printed
 v2 bhavadipika 361 (pp179-180) includes the unlabelled समुच्चयवादी प्रष्टव्यः paragraph before भावप्रकाशः
 v2 bhavadipika 399 (pp190-191) includes the unlabelled ननु निराहारत्वेन paragraph; 409 (p194) includes the मूले paragraph, both before भावप्रकाशः
+v2 bhavadipika 439 (pp205-206) includes the unlabelled ननूपगीतायां and तद्धेतुषु paragraphs; 449 (p208): मनप्रसादद्वारेन्द्रिय read as printed (print damaged)
+v2 bhavadipika 458 is p212 only; includes the unlabelled paragraphs ननु रागद्वेष, नन्वेवं, भावबोधे तु, वाक्यद्वयस्येति before भावप्रकाशः on p213
