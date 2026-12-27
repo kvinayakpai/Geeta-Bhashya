@@ -72,3 +72,4 @@ p410 क्वचित्पाठः (print कचित्?), तत्वज
 p445 गह्यते kept as printed
 p456 संयोज्यति kept as printed
 p483 तत्सन्निधानोपता, निरासार्थमस् kept as printed
+p515 श्रियं वमाना: print faint, could read त्रमाना; त्वमाना
