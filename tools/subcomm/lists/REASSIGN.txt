@@ -373,3 +373,5 @@ v3 bhavadipika 776 (p264) ch6 opening verse included; 786 is p268 only; printed 
 v3 bhavadipika 805 (pp275-277) includes unlabelled वस्तुतस्तु, समाधिपरिपाक and ननु गीतानुसारेण paragraphs; printed "उत्पन्नापराक्षज्ञानिनः", "मारुरुक्षोःअपरोक्ष", stray quote in "विधिर्विधीयत’" kept
 v3 bhavadipika 823 (pp281-282) includes unlabelled ननु प्रयत्नं paragraph; printed "दृष्टा" and "साधयितरी" kept
 v3 bhavadipika 852 (p289) includes quoted verse and unlabelled इति वचनेन paragraph; printed "आत्मनःजीवस्य" kept
+v3 bhavadipika 876 (p298) includes unlabelled ननु हेतुः and अनेनेति paragraphs; printed "शिलपादि" kept
+v3 bhavadipika 884 is pp305-306 (anchor listed 307), includes unlabelled ननु कूटशब्द, नन्वत्र ष्टुना, quoted verse, यथा षण्णां, क्तप्रत्यय and ननु एवम्भूतः paragraphs; printed "सोमयोजी"/"सोमयाजी", unmatched quotes kept
