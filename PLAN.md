@@ -80,7 +80,7 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 Order: volume 1 (introduction, chapter 1, chapter 2.1 to 2.48), then volumes 2, 3
 and 4 as soon as their split copies are available.
 
-### Phase 2: The commentaries (Prameyadipika volumes 1 and 2, up to the end of chapter 3, typed and in Kannada script; volumes 3 and 4 next, then meanings)
+### Phase 2: The commentaries (Prameyadipika volumes 1 to 3, up to the end of chapter 8, typed and in Kannada script; volume 4 next, then meanings)
 Same steps (segment, verify, Kannada script, Kannada meaning) for the commentary
 layers, in this order:
 1. प्रमेयदीपिका (Jayatirtha)
@@ -151,3 +151,4 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
 
 - 2026-12-27: Prameyadipika volume 1 (introduction to 2.48) typed from the page images, 117 pieces, tied to the bhashya passages, shown on the page in Kannada script. Kannada meanings for it next, then volumes 2 to 4.
 - 2026-12-27: Prameyadipika volume 2 (2.49 to the end of chapter 3) typed from the page images, 149 pieces, tied to the bhashya passages, on the page in Kannada script. Readings in data/vol2/PRAMEYADIPIKA_CHECK.md. Volumes 3 and 4 next.
+- 2026-12-27: Prameyadipika volume 3 (chapters 4 to 8) typed from the page images, 203 pieces, tied to the bhashya passages, on the page in Kannada script. Readings in data/vol3/PRAMEYADIPIKA_CHECK.md. Volume 4 next.
