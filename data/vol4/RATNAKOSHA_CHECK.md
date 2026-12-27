@@ -11,3 +11,6 @@ p66 राजन्नित्याभिव्यक्तरूपात्,
 p67 भूतसम्बन्धाधीन...प्रवृत्तिनिमित्तकाभ्यां printed, kept
 p69 मूलरूपस्येवाबन्धक printed, kept
 p72 सप्तमाध्यये, भूतशब्दमहच्छब्द ईश्वरशब्दानाम्, पुन ‘ब्रह्म’ printed, kept
+p77 ऐकपद्येन printed, kept; p78 रुग्मिणि printed, kept
+p82 कलेबरम्, प्रधानपरयो printed, kept; p83 तद्वध तस्य printed, kept
+p88 सम्भवनाविषय printed (heading), kept
