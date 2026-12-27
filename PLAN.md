@@ -156,3 +156,4 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
 - 2026-12-27: Kannada meanings (machine-made, labelled) for the Prameyadipika volume 1 (introduction to 2.48), all 117 pieces, on the page under each piece. Volumes 2 to 4 next.
 - 2026-12-27: Kannada meanings for the Prameyadipika volume 2 (2.49 to the end of chapter 3), all 149 pieces. Volumes 3 and 4 next.
 - 2026-12-27: Kannada meanings for the Prameyadipika volume 3 (chapters 4 to 8), all 203 pieces. Volume 4 next.
+- 2026-12-27: Kannada meanings for the Prameyadipika volume 4 (chapters 9 to 18), all 233 pieces. The Prameyadipika now has Kannada meanings for all 18 chapters (702 pieces). The other commentaries next.
