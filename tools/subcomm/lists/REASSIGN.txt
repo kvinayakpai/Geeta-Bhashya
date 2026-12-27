@@ -266,3 +266,6 @@ v1 bhavadipika 971: स्थरीकरणं, चतुर्मुखोप�
 v1 bhavadipika 987: निष्कामकर्माकृत्वा, ज्ञानादेर्लभात्, महाफललभेन kept as printed; 993: शङ्कानुदयेनेवेत्यनेन as printed
 v1 bhavadipika 1002: अनुष्ठानवचनादिर्थः, प्रतिषेधेर्थः, स्यादिर्थः kept as printed
 v1 bhavadipika 1011: कामित्वाविशेषादिर्थः, कर्तव्यत्व इति शेष ॥ kept as printed; 1019: कर्तव्यतोक्ते as printed; 1029: स्पष्टनं as printed
+v2 bhavadipika 9: देशाव्यवधानम्, योगानुष्ठानेर्थः kept as printed; heading here names the author श्रीनिवासतीर्थ
+v2 bhavadipika 19: कमर्फलात्, आर्जयतीर्थः, यद्युक्त सन् kept as printed
+v2 bhavadipika 28: विशेषश्रुतेरेति, निरवकाशत्वादिर्थः, उपासनेक्तेः kept as printed; 34: स्यादिर्थस्य, प्रमाणमितत्वेन kept as printed
