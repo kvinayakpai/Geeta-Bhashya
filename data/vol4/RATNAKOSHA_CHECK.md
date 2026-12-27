@@ -1,0 +1,4 @@
+# Ratnakosha vol 4: printed readings kept as printed (CHECK = doubtful reading)
+p37 अव्ययीभावत्वेनव्ययीभावत्वे printed, kept
+p40 अङ्गुष्ठेतीति इति, बहिर्योगउपसंव्यान printed, kept
+p45 मूर्ति देहो, चशब्द तुशब्दार्थः printed, kept

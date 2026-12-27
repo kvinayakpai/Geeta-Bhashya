@@ -84,3 +84,5 @@ v3 block 1157 (p381): Ratnakosha on verse 6.46, printed before verse 6.47 and th
 1824 (pp620-621, गीताक्षरार्थ on 8.20 printed before verse 21 and the joint bhashya) -> 8.20-21.0
 p619 and p620: the same गीताक्षरार्थ on 8.19 is printed twice (after 1817 and after 1822); typed both as printed
 1865 -> 8.25.v, 1867 -> 8.26.v (no bhashya on 8.25, 8.26), 1880 -> 8.28.v with ch8 colophon
+18 -> 9.2.0 (piece on verse 9.2, after the राजविद्या bhashya)
+39 -> 9.3.v (verse 9.3 has no bhashya)
