@@ -371,3 +371,4 @@ v3 bhavadipika 757 (p256) includes quoted verse with printed dotted ellipsis and
 v3 bhavadipika 767 is p259 only, ch 5 end with closing verse and colophon; colophon prints "भावप्रदीपिकाख्यायां" (the Bhavadipika label elsewhere), kept as printed
 v3 bhavadipika 776 (p264) ch6 opening verse included; 786 is p268 only; printed "कर्मनुष्ठान" and "धारणाकिम्" kept
 v3 bhavadipika 805 (pp275-277) includes unlabelled वस्तुतस्तु, समाधिपरिपाक and ननु गीतानुसारेण paragraphs; printed "उत्पन्नापराक्षज्ञानिनः", "मारुरुक्षोःअपरोक्ष", stray quote in "विधिर्विधीयत’" kept
+v3 bhavadipika 823 (pp281-282) includes unlabelled ननु प्रयत्नं paragraph; printed "दृष्टा" and "साधयितरी" kept
