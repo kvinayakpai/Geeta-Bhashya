@@ -245,3 +245,6 @@ v1 bhavadipika 446 is p281; 454 runs pp285-286 incl. unlabelled paragraphs on p2
 v1 bhavadipika 462 is pp290-291
 v1 bhavadipika 485: असत सतश्चाभाव, षद्लृ kept as printed
 v1 bhavadipika 513: सिद्धार्थताया, प्रतिबिम्बात्मनाश शक्येतेति kept as printed
+v1 bhavadipika 537: कुघोः किः, इषुधीर्युगपच्चकर्ते kept as printed
+v1 bhavadipika 578: क्रमेनं, अविनाशित्त्वादिना kept as printed; 596: निमित्तैश्चा विनाशिनोऽपि as printed
+v1 bhavadipika 604: नेनमिति, वैय्यर्थ्यमितित्यर्थः, इत्यदिना kept as printed; 612: अर्थभेदमाहेत्यर्थ ॥ as printed
