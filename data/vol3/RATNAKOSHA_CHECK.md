@@ -85,3 +85,5 @@ p537 उपचयोभिसंहित printed, kept; p538 परुषः pr
 p552 अहीशे के printed (line-end; अहीशे / ऽहीशे?), kept CHECK
 p564 तत्रेवास्मच्छब्दादे printed, kept
 p573 बौद्धेनात्माभिमान printed, kept CHECK
+p577 मद्भद्भावम् printed, kept
+p583 सामाधिकरण्ये, शतृशनचौ, आकार एव printed, kept
