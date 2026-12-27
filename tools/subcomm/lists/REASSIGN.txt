@@ -369,3 +369,5 @@ v3 bhavadipika 713 (pp237-238) includes unlabelled असम्भवित्�
 v3 bhavadipika 722 (p243) includes unlabelled प्रमाणविरोधादिति paragraph; 731 is p247 (its ननु द्वेधाभावो paragraph follows Bhavaprakasha, left to it)
 v3 bhavadipika 757 (p256) includes quoted verse with printed dotted ellipsis and unlabelled ततश्चेति paragraph; printed "२७.२८" kept
 v3 bhavadipika 767 is p259 only, ch 5 end with closing verse and colophon; colophon prints "भावप्रदीपिकाख्यायां" (the Bhavadipika label elsewhere), kept as printed
+v3 bhavadipika 776 (p264) ch6 opening verse included; 786 is p268 only; printed "कर्मनुष्ठान" and "धारणाकिम्" kept
+v3 bhavadipika 805 (pp275-277) includes unlabelled वस्तुतस्तु, समाधिपरिपाक and ननु गीतानुसारेण paragraphs; printed "उत्पन्नापराक्षज्ञानिनः", "मारुरुक्षोःअपरोक्ष", stray quote in "विधिर्विधीयत’" kept
