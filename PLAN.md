@@ -29,8 +29,8 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavadipika (Srinivasa, श्री.टि.) | in progress: vol 1 done (106 pieces); vol 2 at 3.15 | not started |
 
 ### Where the Bhavadipika typing stopped
-- Bhavadipika is typed through: vol 2, 3.15 (last block 947, PDF p422).
-- Bhavadipika next block: vol 2, block 955 (p424)
+- Bhavadipika is typed through: vol 2, 3.15 (last block 972, PDF p431).
+- Bhavadipika next block: vol 2, block 979 (pp434-435)
 - Anchor lists: `tools/subcomm/lists/vV_bhavadipika_anchor.txt` (made with `sb/anchor.py V bhavadipika`). Pieces already typed earlier from other labels are in `vV_bhavadipika_hold.txt` and go in with the volume.
 - Push with `K=bhavadipika V=N ./push2.sh "msg" "typed-through" "next" "status-cell"` from the work folder.
 
