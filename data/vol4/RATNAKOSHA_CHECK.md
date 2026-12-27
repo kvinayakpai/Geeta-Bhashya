@@ -73,3 +73,4 @@ p445 गह्यते kept as printed
 p456 संयोज्यति kept as printed
 p483 तत्सन्निधानोपता, निरासार्थमस् kept as printed
 p515 श्रियं वमाना: print faint, could read त्रमाना; त्वमाना
+p519 पीरणता, p520 शङ्करीत्या? (p521 शङ्करीत्या) kept as printed
