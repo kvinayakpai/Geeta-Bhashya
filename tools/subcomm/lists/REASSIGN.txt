@@ -382,3 +382,5 @@ v3 bhavadipika 917 (pp327-328) includes unlabelled ननु गोमहिष�
 v3 bhavadipika 924 is p330 only
 v3 bhavadipika 972 is p338 only; printed "युजूधात्वर्थः" kept
 v3 bhavadipika 997 p342; printed "पश्ययन्नित्यन्वयस्य" kept
+v3 bhavadipika 1016 (pp346-347); printed "न्यायादि भावः", "अपराक्षज्ञानिन", "मुमुक्षणेति" kept
+v3 bhavadipika 1025 is p348 only; printed "मनोनिग्रह" in 1034 kept
