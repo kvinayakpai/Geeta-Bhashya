@@ -80,7 +80,7 @@ from there unchanged and keys the bhashya to the same `chapter.verse` keys.
 Order: volume 1 (introduction, chapter 1, chapter 2.1 to 2.48), then volumes 2, 3
 and 4 as soon as their split copies are available.
 
-### Phase 2: The commentaries
+### Phase 2: The commentaries (Prameyadipika volume 1 typed and in Kannada script; meanings next)
 Same steps (segment, verify, Kannada script, Kannada meaning) for the commentary
 layers, in this order:
 1. प्रमेयदीपिका (Jayatirtha)
@@ -148,3 +148,5 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
   under the repo numbering. Details in `data/vol4/CHECK.md`. Madhva's bhashya
   is now on the web page for all 18 chapters. Commentaries (Prameyadipika
   first) next.
+
+- 2026-12-27: Prameyadipika volume 1 (introduction to 2.48) typed from the page images, 117 pieces, tied to the bhashya passages, shown on the page in Kannada script. Kannada meanings for it next, then volumes 2 to 4.
