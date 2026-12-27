@@ -159,3 +159,4 @@ conversion is automatic once the Sanskrit is verified, while meanings are slow.
 - 2026-12-27: Kannada meanings for the Prameyadipika volume 4 (chapters 9 to 18), all 233 pieces. The Prameyadipika now has Kannada meanings for all 18 chapters (702 pieces). The other commentaries next.
 - 2026-12-27: The first publish of the volume 4 meanings failed on GitHub's side ("try again later"); republished with this commit.
 - 2026-12-27: Bhavapradipika (Sri Padmanabhatirtha) volume 1 (introduction to 2.47) typed from the page images, 67 pieces, on the page in Kannada script above the Prameyadipika. The book's block 1 also holds the Bhavaprakashika's opening verses; those go with the Bhavaprakashika.
+- 2026-12-27: Bhavapradipika volume 2 (2.49 to the end of chapter 3), 142 pieces. Two blocks left out: block 111 repeats block 108 (the scan repeats PDF pages 77-78), and block 1219 is a Vakyarthapradipa piece.
