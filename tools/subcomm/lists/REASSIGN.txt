@@ -264,3 +264,5 @@ v1 bhavadipika 943: गूढोत्मा kept as printed
 v1 bhavadipika 964: प्रकरान्तरेण, व्याचष्ट, कर्मगात्रकरणे, इत्यनेनेर्थः kept as printed
 v1 bhavadipika 971: स्थरीकरणं, चतुर्मुखोपदेशायोग्यत्वं kept as printed
 v1 bhavadipika 987: निष्कामकर्माकृत्वा, ज्ञानादेर्लभात्, महाफललभेन kept as printed; 993: शङ्कानुदयेनेवेत्यनेन as printed
+v1 bhavadipika 1002: अनुष्ठानवचनादिर्थः, प्रतिषेधेर्थः, स्यादिर्थः kept as printed
+v1 bhavadipika 1011: कामित्वाविशेषादिर्थः, कर्तव्यत्व इति शेष ॥ kept as printed; 1019: कर्तव्यतोक्ते as printed; 1029: स्पष्टनं as printed
