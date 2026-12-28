@@ -485,3 +485,5 @@ v4 bhavadipika 189 (p98)
 v4 bhavadipika 198 (p100)
 v4 bhavadipika 205 (p102)
 v4 bhavadipika 214 (p104) includes unlabelled केचित्तु and मुमुक्षोरपि paragraphs
+v4 bhavadipika 229 (p108)
+v4 bhavadipika 238 (p110)
