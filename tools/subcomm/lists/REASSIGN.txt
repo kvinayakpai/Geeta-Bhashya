@@ -513,3 +513,5 @@ v4 bhavadipika 496 (p200); printed "नतु तद इति", "धातो �
 v4 bhavadipika 509 (pp204-205) includes unlabelled धर्मसूनुरपीति paragraph; printed "साक्षाद्भगवतारत्व" kept
 v4 bhavadipika 516 (pp207-208)
 v4 bhavadipika 524 (p210)
+v4 bhavadipika 538 (pp215-216) ch 11 opening verse (printed "भावप्रदीपिकाम्" kept); ch 10 has no Bhavadipika closing verse or colophon in this edition (pp210-214 checked)
+v4 bhavadipika 548 (p218)
