@@ -481,3 +481,5 @@ v4 bhavadipika 156 (p86) includes unlabelled अत्राहुः गुर�
 v4 bhavadipika 165 (p89)
 v4 bhavadipika 174 (p92) includes unlabelled अयं भावः paragraph
 v4 bhavadipika 182 (p96) includes unlabelled संरम्भः paragraph
+v4 bhavadipika 189 (p98)
+v4 bhavadipika 198 (p100)
