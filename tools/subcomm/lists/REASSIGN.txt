@@ -507,3 +507,5 @@ v4 bhavadipika 420 (p170); printed "कत्वाद् ," "विप्रस
 v4 bhavadipika 437 (p176); printed "नलोपाभावो नेति" kept
 v4 bhavadipika 448 (pp184-185) includes unlabelled वयतेर्वेष्टेश्चेति paragraph; printed "वशधातो", "विश प्रवेशने ... सस्य षत्वे" kept
 v4 bhavadipika 460 (pp189-190); printed "ली श्लेषणे" kept
+v4 bhavadipika 473 (p193)
+v4 bhavadipika 487 (pp197-198)
