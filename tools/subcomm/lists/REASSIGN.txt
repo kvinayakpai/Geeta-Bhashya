@@ -519,3 +519,5 @@ v4 bhavadipika 568 (pp222-223)
 v4 bhavadipika 584 (p229)
 v4 bhavadipika 604 (p237); scan shows "परिप्रमाणे" (font rendering of परिमाणे, as in the next line), typed परिमाणे
 v4 bhavadipika 611 (p238 only); scan "पग्मिाण" is a font break of परिमाण, typed परिमाण; printed "गुणा श्रुताः" kept
+v4 bhavadipika 619 (p241) includes unlabelled अत्रापीति paragraph
+v4 bhavadipika 634 (pp244-245); printed stray "." before अनलार्क kept
