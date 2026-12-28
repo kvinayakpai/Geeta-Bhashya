@@ -468,3 +468,6 @@ v4 bhavadipika 28 (pp37-38); printed "कु गतिप्रादयः", "�
 v4 bhavadipika 36 (p41); printed "यो प्राणे" kept
 v4 bhavadipika 52 is p48 only
 v4 bhavadipika 60 (p50); printed "सङ्क्रामणस्य", "आकशनिष्ठ", "कृत्त्वादि" kept
+v4 bhavadipika 67 (p52)
+v4 bhavadipika 74 (p54)
+v4 bhavadipika 81 is p55 only (p56 unlabelled paragraph follows Ratnakosha)
