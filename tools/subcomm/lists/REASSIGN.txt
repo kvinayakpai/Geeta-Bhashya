@@ -477,3 +477,5 @@ v4 bhavadipika 108 (p67)
 v4 bhavadipika 129 (p75)
 v4 bhavadipika 137 (pp79-80) includes quoted verses and unlabelled इत्यादिना paragraph; printed "रुग्मिणि", "हरेर्भक्ता" kept
 v4 bhavadipika 143 (pp81-82)
+v4 bhavadipika 156 (p86) includes unlabelled अत्राहुः गुरुचरणाः paragraph
+v4 bhavadipika 165 (p89)
