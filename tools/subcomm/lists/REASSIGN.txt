@@ -529,3 +529,5 @@ v4 bhavadipika 684 (p262); printed "भगवद्धर्मवचित्�
 v4 bhavadipika 692 (pp265-266) includes unlabelled श्रुतिद्वयगत paragraph; printed "अनुपचरित्वद्योतक" kept
 v4 bhavadipika 699 (pp268-269)
 v4 bhavadipika 707 (p271)
+v4 bhavadipika 717 (pp275-276) includes unlabelled बोधनात् paragraph; printed "स्तुत् ,स्तोम", "हृषी हृष्यौ हृष्य" kept
+v4 bhavadipika 725 (p279); printed "अग्नीषोमकृतै", "कर्मभि" kept
