@@ -526,4 +526,6 @@ v4 bhavadipika 662 (p253)
 v4 bhavadipika 668 (pp256-257) includes unlabelled तद्ध्यायिनः paragraph; printed "द्रष्टुरिति" kept
 v4 bhavadipika 676 (p259)
 v4 bhavadipika 684 (p262); printed "भगवद्धर्मवचित्वे", "कल कामधेनुः" kept
-v4 bhavadipika 692 (pp265-266) includes unlabelled श्रुतिद्वयगत paragraph; printed "अनुपचरित्वद्योतक", "षड्ऊर्मिसंज्ञकानां" (scan षडूर्मि) typed as printed form षड्ऊर्मि
+v4 bhavadipika 692 (pp265-266) includes unlabelled श्रुतिद्वयगत paragraph; printed "अनुपचरित्वद्योतक" kept
+v4 bhavadipika 699 (pp268-269)
+v4 bhavadipika 707 (p271)
