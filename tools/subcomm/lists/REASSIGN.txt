@@ -479,3 +479,5 @@ v4 bhavadipika 137 (pp79-80) includes quoted verses and unlabelled इत्य�
 v4 bhavadipika 143 (pp81-82)
 v4 bhavadipika 156 (p86) includes unlabelled अत्राहुः गुरुचरणाः paragraph
 v4 bhavadipika 165 (p89)
+v4 bhavadipika 174 (p92) includes unlabelled अयं भावः paragraph
+v4 bhavadipika 182 (p96) includes unlabelled संरम्भः paragraph
