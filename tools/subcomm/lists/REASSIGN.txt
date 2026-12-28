@@ -494,3 +494,5 @@ v4 bhavadipika 299 (pp124-125); verses typed as printed
 v4 bhavadipika 307 (pp127-128) includes unlabelled यदि सुदुराचाराणाम् paragraph
 v4 bhavadipika 313 (p129)
 v4 bhavadipika 320 (p131) includes ch 9 closing verse and colophon
+v4 bhavadipika 330 (p135) ch 10 opening verse and intro piece; anchor ref 9.31.3 kept (the ch 10 intro bhashya is stored there)
+v4 bhavadipika 343 (p141); printed "तथाच" kept
