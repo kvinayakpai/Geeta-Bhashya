@@ -498,3 +498,6 @@ v4 bhavadipika 330 (p135) ch 10 opening verse and intro piece; anchor ref 9.31.3
 v4 bhavadipika 343 (p141); printed "तथाच" kept
 v4 bhavadipika 350 (pp143-144) includes unlabelled न तत्प्रभावम् paragraph
 v4 bhavadipika 358 (pp145-146); printed "ल्यु णिनि", "इतिचेत्" kept
+v4 bhavadipika 366 (p148)
+v4 bhavadipika 378 (p153)
+v4 bhavadipika 387 (p159); printed dots in quoted verse and "मानसत्वस्य" kept
