@@ -12,7 +12,7 @@ such wherever they appear.
 
 ## Status and how to resume (kept current; read this first)
 
-Last updated: 2026-12-28 01:48 UTC, after commit "Bhavadipika vol 4: chapter 9, verses 29 to 31, in Kannada script".
+Last updated: 2026-12-28 01:49 UTC, after commit "Bhavadipika vol 4: chapter 9 to its colophon, in Kannada script".
 Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main republishes).
 
 ### Done and live
@@ -26,11 +26,11 @@ Live page: https://kvinayakpai.github.io/Geeta-Bhashya/ (every push to main repu
 | Bhavadipa (Raghavendratirtha) | all 18 chapters (103 + 134 + 174 + 195; none for ch 1) | not started |
 | Vakyarthapradipa (Pandurangi Keshavacharya) | all 18 chapters (25 + 45 + 39 + 52) | not started |
 | Bhavaratnakosha (Sumatindratirtha, सु.टि.) | complete: introduction to end of chapter 18 (vol 1: 169, vol 2: 149, vol 3: 241, vol 4: 442) | not started |
-| Bhavadipika (Srinivasa, श्री.टि.) | in progress: vols 1-3 done (106 + 147 + 185 pieces); vol 4 at 9.32 | not started |
+| Bhavadipika (Srinivasa, श्री.टि.) | in progress: vols 1-3 done (106 + 147 + 185 pieces); vol 4 ch 9 to colophon | not started |
 
 ### Where the Bhavadipika typing stopped
-- Bhavadipika is typed through: vol 4, 9.31 (last block 299, PDF pp124-125).
-- Bhavadipika next block: vol 4, block 307 (pp127-128)
+- Bhavadipika is typed through: vol 4, 9.31-34 and ch 9 colophon (last block 320, PDF p131).
+- Bhavadipika next block: vol 4, block 330 (pp135-136)
 - Anchor lists: `tools/subcomm/lists/vV_bhavadipika_anchor.txt` (made with `sb/anchor.py V bhavadipika`). Pieces already typed earlier from other labels are in `vV_bhavadipika_hold.txt` and go in with the volume.
 - Push with `K=bhavadipika V=N ./push2.sh "msg" "typed-through" "next" "status-cell"` from the work folder.
 

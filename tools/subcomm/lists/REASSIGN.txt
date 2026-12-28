@@ -491,3 +491,6 @@ v4 bhavadipika 246 (pp112-113)
 v4 bhavadipika 256 (p115)
 v4 bhavadipika 288 (p122); printed "कुत ?" kept
 v4 bhavadipika 299 (pp124-125); verses typed as printed
+v4 bhavadipika 307 (pp127-128) includes unlabelled यदि सुदुराचाराणाम् paragraph
+v4 bhavadipika 313 (p129)
+v4 bhavadipika 320 (p131) includes ch 9 closing verse and colophon
