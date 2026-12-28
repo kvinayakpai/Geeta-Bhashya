@@ -523,3 +523,5 @@ v4 bhavadipika 619 (p241) includes unlabelled अत्रापीति paragr
 v4 bhavadipika 634 (pp244-245); printed stray "." before अनलार्क kept
 v4 bhavadipika 642 (pp247-248); printed "नेत्रत्वोक्ते" kept
 v4 bhavadipika 662 (p253)
+v4 bhavadipika 668 (pp256-257) includes unlabelled तद्ध्यायिनः paragraph; printed "द्रष्टुरिति" kept
+v4 bhavadipika 676 (p259)
