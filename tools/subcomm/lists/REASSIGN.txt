@@ -489,3 +489,5 @@ v4 bhavadipika 229 (p108)
 v4 bhavadipika 238 (p110)
 v4 bhavadipika 246 (pp112-113)
 v4 bhavadipika 256 (p115)
+v4 bhavadipika 288 (p122); printed "कुत ?" kept
+v4 bhavadipika 299 (pp124-125); verses typed as printed
